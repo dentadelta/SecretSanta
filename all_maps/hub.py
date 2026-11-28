@@ -23,6 +23,18 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse
 
+
+class QuietServer(ThreadingHTTPServer):
+    """Web server that doesn't print a scary error when the map window closes a connection
+    (switching maps, reloading or closing the window). That's normal, nothing is broken."""
+
+    def handle_error(self, request, client_address):
+        import sys
+        if isinstance(sys.exc_info()[1], ConnectionError):   # aborted / reset / broken pipe
+            return
+        super().handle_error(request, client_address)
+
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 DATA = HERE / "data"
@@ -334,7 +346,7 @@ def main():
     except Exception:
         pass
     DATA.mkdir(exist_ok=True)
-    srv = ThreadingHTTPServer(("127.0.0.1", a.port), Handler)
+    srv = QuietServer(("127.0.0.1", a.port), Handler)
     srv.daemon_threads = True
     url = f"http://127.0.0.1:{a.port}/"
     print(f"All maps: {url}")

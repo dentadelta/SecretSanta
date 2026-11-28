@@ -27,6 +27,18 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
+
+class QuietServer(ThreadingHTTPServer):
+    """Web server that doesn't print a scary error when the map window closes a connection
+    (switching maps, reloading or closing the window). That's normal, nothing is broken."""
+
+    def handle_error(self, request, client_address):
+        import sys
+        if isinstance(sys.exc_info()[1], ConnectionError):   # aborted / reset / broken pipe
+            return
+        super().handle_error(request, client_address)
+
+
 from PIL import Image
 
 from locate import HERE, NAME_RE, SHOTS, compass, parse_name
@@ -666,7 +678,7 @@ def main():
     wm = Re3mrMap()
     host = "0.0.0.0" if a.lan else "127.0.0.1"
     ThreadingHTTPServer.daemon_threads = True
-    srv = ThreadingHTTPServer((host, a.port), Handler)
+    srv = QuietServer((host, a.port), Handler)
     srv.meta = {"width": wm.cal["width"], "height": wm.cal["height"], "scale": VIEW_SCALE,
                 "mini": {"region": MINI_REGION, "w": MINI_W, "h": MINI_H}}
     view_base()   # load the map picture now, not on the first screenshot

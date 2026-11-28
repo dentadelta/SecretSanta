@@ -30,6 +30,18 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
+
+class QuietServer(ThreadingHTTPServer):
+    """Web server that doesn't print a scary error when the map window closes a connection
+    (switching maps, reloading or closing the window). That's normal, nothing is broken."""
+
+    def handle_error(self, request, client_address):
+        import sys
+        if isinstance(sys.exc_info()[1], ConnectionError):   # aborted / reset / broken pipe
+            return
+        super().handle_error(request, client_address)
+
+
 from PIL import Image
 
 from locate import HERE, NAME_RE, SHOTS, compass, parse_name
@@ -552,7 +564,7 @@ def main():
     im = InterchangeMap()
     host = "0.0.0.0" if a.lan else "127.0.0.1"
     ThreadingHTTPServer.daemon_threads = True
-    srv = ThreadingHTTPServer((host, a.port), Handler)
+    srv = QuietServer((host, a.port), Handler)
     srv.meta = {"width": im.width, "height": im.height, "A": im.A,
                 "boxes": {k: v["box"] for k, v in im.floors.items()}, "floorNames": FLOOR_NAMES}
     srv.meta["places"] = [{"name": p["name"], "x": p["x"], "z": p["z"], "where": p.get("where", "any")} for p in im.places if p.get("where", "any") != "outside"]   # names shown on the map
