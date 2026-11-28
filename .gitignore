@@ -20,3 +20,4 @@ __pycache__/
 */data/tarkovdev/*.png
 interchange_nav/data/re3mr/InterchangeRe3mr.png
 woods_nav/output/
+*/data/last.json

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Map</title>
+<style>
+  :root { --bg: #0c0e0d; --card: #151917; --line: #2a302c; --text: #e8ece9; --muted: #8b958f; --accent: #ffd23f; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
+    font: 15px/1.3 "Segoe UI", system-ui, sans-serif; overflow: hidden; }
+  #bar { height: 40px; display: flex; align-items: center; gap: 12px; padding: 0 14px; background: var(--card);
+    border-bottom: 1px solid var(--line); box-sizing: border-box; }
+  #bar label { color: var(--muted); font-size: 13px; }
+  #pick { background: #1b201d; color: var(--text); border: 1px solid var(--accent); border-radius: 7px;
+    padding: 4px 10px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; min-width: 190px; }
+  #pick:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  #status { color: var(--muted); font-size: 13px; }
+  #status.bad { color: #ff8a70; }
+  #frame { position: absolute; top: 40px; left: 0; right: 0; bottom: 0; width: 100%; height: calc(100% - 40px); border: 0; }
+  #empty { position: absolute; top: 40px; left: 0; right: 0; bottom: 0; display: flex; align-items: center;
+    justify-content: center; color: var(--muted); font-size: 18px; }
+</style>
+</head>
+<body>
+<div id="bar">
+  <label for="pick">Map</label>
+  <select id="pick"></select>
+  <span id="status"></span>
+</div>
+<div id="empty">Pick a map at the top.</div>
+<iframe id="frame" title="Map" hidden></iframe>
+<script>
+(async () => {
+  const pick = document.getElementById('pick'), status = document.getElementById('status');
+  const frame = document.getElementById('frame'), empty = document.getElementById('empty');
+  const info = await (await fetch('hub/maps')).json();
+  pick.innerHTML = '<option value="" disabled>Choose a map…</option>' +
+    info.maps.map(m => `<option value="${m.key}">${m.name}</option>`).join('');
+  let busy = false;
+  async function show(key) {
+    if (!key || busy) return;
+    busy = true; pick.disabled = true;
+    const name = info.maps.find(m => m.key === key).name;
+    status.className = ''; status.textContent = `Starting ${name}…`;
+    try {
+      const r = await (await fetch('hub/switch', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ map: key }) })).json();
+      if (r.ok) {
+        frame.src = `map/${key}/`;
+        frame.hidden = false; empty.hidden = true;
+        document.title = `${name} Live Map`;
+        status.textContent = '';
+      } else {
+        status.className = 'bad'; status.textContent = r.message;
+      }
+    } catch (e) {
+      status.className = 'bad'; status.textContent = 'Lost the connection to the map program.';
+    }
+    busy = false; pick.disabled = false;
+  }
+  pick.onchange = () => { show(pick.value); pick.blur(); };
+  const start = info.active || info.last;
+  pick.value = start || '';
+  if (start) show(start);
+})();
+</script>
+</body>
+</html>
