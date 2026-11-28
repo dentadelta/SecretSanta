@@ -70,10 +70,20 @@ def tarkov_shots():
     return [n for _, n in out]
 
 
+# Any screenshot the game saved, e.g. "2026-11-21[14-08]_7.95 (0).png" from a menu or loading screen (no position in it).
+GAME_SHOT_RE = re.compile(r"^\d{4}-\d{2}-\d{2}\[\d{2}-\d{2}\]_.*\.png$", re.IGNORECASE)
+
+
+def menu_shots():
+    """Screenshots the game saved outside a raid (menus, loading screen, hideout): no position, so the map can't use them."""
+    with os.scandir(SHOTS) as it:
+        return [e.name for e in it if e.is_file() and GAME_SHOT_RE.match(e.name) and not NAME_RE.match(e.name)]
+
+
 def delete_old(paths):
     """Permanently delete old screenshots (like Shift+Delete: they don't go to the Recycle Bin).
 
-    Only ever called with Tarkov screenshots (names carrying coordinates) from the Screenshots folder."""
+    Only ever called with screenshots the game saved (its own date-stamped names) in the Screenshots folder."""
     for p in paths:
         if p.name in reading:
             continue   # still being read for extracts; it goes next time
@@ -270,7 +280,7 @@ def watcher(im, keep_old):
                 print(f"[{time.strftime('%H:%M:%S')}] {entry['floorName']}: {n['m']} m {n['dir']} of {n['place']}, "
                       f"facing {entry['facing']} ({entry['bearing']}°)")
                 if not keep_old:
-                    old = [SHOTS / x for x in names[:-1]]
+                    old = [SHOTS / x for x in names[:-1] + menu_shots()]
                     threading.Thread(target=delete_old, args=(old,), daemon=True).start()
             if page_stamp() != state.get("page"):
                 publish()   # page file was updated: open windows reload themselves
