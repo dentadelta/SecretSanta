@@ -1,0 +1,74 @@
+[
+ {
+  "name": "Seaport Terminal",
+  "x": 283.7,
+  "z": -237.1,
+  "where": "any"
+ },
+ {
+  "name": "Armory",
+  "x": 217.4,
+  "z": -233.0,
+  "where": "any"
+ },
+ {
+  "name": "Admin Building",
+  "x": 133.4,
+  "z": -147.3,
+  "where": "any"
+ },
+ {
+  "name": "Pump Station",
+  "x": 160.4,
+  "z": 276.3,
+  "where": "any"
+ },
+ {
+  "name": "Oil Tanks",
+  "x": 156.1,
+  "z": 181.8,
+  "where": "any"
+ },
+ {
+  "name": "Warehouses",
+  "x": 127.4,
+  "z": -41.2,
+  "where": "any"
+ },
+ {
+  "name": "Infiltration",
+  "x": 123.8,
+  "z": -415.5,
+  "where": "any"
+ },
+ {
+  "name": "ZUBR (Escape from Tarkov)",
+  "x": -298.2,
+  "z": 76.9,
+  "where": "any"
+ },
+ {
+  "name": "Cranes",
+  "x": -115.1,
+  "z": 110.6,
+  "where": "any"
+ },
+ {
+  "name": "West Pier",
+  "x": -220.7,
+  "z": 348.6,
+  "where": "any"
+ },
+ {
+  "name": "Rail Yard",
+  "x": -16.2,
+  "z": 64.7,
+  "where": "any"
+ },
+ {
+  "name": "Passenger Berths",
+  "x": 343.0,
+  "z": -228.7,
+  "where": "any"
+ }
+]

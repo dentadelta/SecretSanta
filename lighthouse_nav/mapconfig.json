@@ -1,0 +1,14 @@
+{
+ "title": "Lighthouse",
+ "normalized_name": "lighthouse",
+ "port": 8773,
+ "transform": [0.2, 0, 0.2, 0],
+ "rotation": 180,
+ "bounds": [[515, -998], [-545, 725]],
+ "svg_file": "Lighthouse.svg",
+ "svg_viewbox": [1059.3752, 1722.9499],
+ "base": {"type": "svg", "px_per_unit": 4, "svg_layers": ["Ground_Level"]},
+ "ground": {"id": "ground", "name": "Ground"},
+ "levels": [],
+ "buttons": ["ground"]
+}

@@ -1,0 +1,368 @@
+[
+ {
+  "name": "Primorsky Ave.",
+  "x": 9,
+  "z": 308,
+  "where": "any"
+ },
+ {
+  "name": "Kilmov St.",
+  "x": 125,
+  "z": 10,
+  "where": "any"
+ },
+ {
+  "name": "Nikitskaya St.",
+  "x": -125,
+  "z": 210,
+  "where": "any"
+ },
+ {
+  "name": "Verhnyaya St.",
+  "x": -112,
+  "z": 361,
+  "where": "any"
+ },
+ {
+  "name": "Malevecha St.",
+  "x": -200,
+  "z": 290,
+  "where": "any"
+ },
+ {
+  "name": "Chekannaya St.",
+  "x": 111,
+  "z": 251,
+  "where": "any"
+ },
+ {
+  "name": "Nizhnyaya St.",
+  "x": -101,
+  "z": 441,
+  "where": "any"
+ },
+ {
+  "name": "Razvedchikov St.",
+  "x": 174,
+  "z": 430,
+  "where": "any"
+ },
+ {
+  "name": "Zmejskij Alley",
+  "x": 140,
+  "z": 150,
+  "where": "any"
+ },
+ {
+  "name": "Kamchatskaya St.",
+  "x": 232,
+  "z": 100,
+  "where": "any"
+ },
+ {
+  "name": "Kilmov Shopping Mall",
+  "x": -128,
+  "z": -35,
+  "where": "any"
+ },
+ {
+  "name": "Beluga",
+  "x": -45,
+  "z": -52,
+  "where": "any"
+ },
+ {
+  "name": "Cardinal Apartments",
+  "x": 99,
+  "z": -71,
+  "where": "any"
+ },
+ {
+  "name": "Construction",
+  "x": 230,
+  "z": 295,
+  "where": "any"
+ },
+ {
+  "name": "Lexos",
+  "x": 66,
+  "z": 305,
+  "where": "any"
+ },
+ {
+  "name": "Sparja Grocery",
+  "x": 140,
+  "z": 300,
+  "where": "any"
+ },
+ {
+  "name": "Cinema",
+  "x": -175,
+  "z": 400,
+  "where": "any"
+ },
+ {
+  "name": "Shestyorochka",
+  "x": -218,
+  "z": 135,
+  "where": "any"
+ },
+ {
+  "name": "Pinewood Hotel",
+  "x": -35,
+  "z": 64,
+  "where": "any"
+ },
+ {
+  "name": "Teppakot / Koener",
+  "x": 65,
+  "z": 398,
+  "where": "any"
+ },
+ {
+  "name": "Concordia",
+  "x": 140,
+  "z": 362,
+  "where": "any"
+ },
+ {
+  "name": "Cardinal Bank",
+  "x": 89,
+  "z": -20,
+  "where": "any"
+ },
+ {
+  "name": "LERM Expo",
+  "x": 239,
+  "z": -60,
+  "where": "any"
+ },
+ {
+  "name": "Sparja Express",
+  "x": -64,
+  "z": 166,
+  "where": "any"
+ },
+ {
+  "name": "Burger Spot",
+  "x": -30,
+  "z": 138,
+  "where": "any"
+ },
+ {
+  "name": "Post Office",
+  "x": 42,
+  "z": 97,
+  "where": "any"
+ },
+ {
+  "name": "Pharmacy 1",
+  "x": 42,
+  "z": 160,
+  "where": "any"
+ },
+ {
+  "name": "Office",
+  "x": -173,
+  "z": 226,
+  "where": "any"
+ },
+ {
+  "name": "Corner Restaurant",
+  "x": -197,
+  "z": 340,
+  "where": "any"
+ },
+ {
+  "name": "Pharmacy 2",
+  "x": -43,
+  "z": 335,
+  "where": "any"
+ },
+ {
+  "name": "Pharmacy 3",
+  "x": 90,
+  "z": -277,
+  "where": "any"
+ },
+ {
+  "name": "Tarbank",
+  "x": 67,
+  "z": 230,
+  "where": "any"
+ },
+ {
+  "name": "School",
+  "x": 211,
+  "z": 129,
+  "where": "any"
+ },
+ {
+  "name": "Vet Clinic",
+  "x": 222,
+  "z": 173,
+  "where": "any"
+ },
+ {
+  "name": "Hive",
+  "x": -212,
+  "z": 300,
+  "where": "any"
+ },
+ {
+  "name": "Family Market",
+  "x": -223,
+  "z": 279,
+  "where": "any"
+ },
+ {
+  "name": "Marked Hotel",
+  "x": -200,
+  "z": 248,
+  "where": "any"
+ },
+ {
+  "name": "South Hotel",
+  "x": -175,
+  "z": 297,
+  "where": "any"
+ },
+ {
+  "name": "Abandon Factory",
+  "x": -119,
+  "z": 287,
+  "where": "any"
+ },
+ {
+  "name": "Diner",
+  "x": -80,
+  "z": 235,
+  "where": "any"
+ },
+ {
+  "name": "Primorskij 49",
+  "x": -13,
+  "z": 244,
+  "where": "any"
+ },
+ {
+  "name": "Prestigio Cafe",
+  "x": 39,
+  "z": 230,
+  "where": "any"
+ },
+ {
+  "name": "Bilbo Coffee",
+  "x": -70,
+  "z": 343,
+  "where": "any"
+ },
+ {
+  "name": "Basement Entrance",
+  "x": -249.0,
+  "z": 243.8,
+  "where": "any"
+ },
+ {
+  "name": "Cardinal Apartment Complex Parking",
+  "x": 104.8,
+  "z": -161.2,
+  "where": "any"
+ },
+ {
+  "name": "Collapsed Crane",
+  "x": 216.1,
+  "z": 272.7,
+  "where": "any"
+ },
+ {
+  "name": "Courtyard",
+  "x": -150.5,
+  "z": 500.1,
+  "where": "any"
+ },
+ {
+  "name": "Crash Site",
+  "x": 312.7,
+  "z": 406.0,
+  "where": "any"
+ },
+ {
+  "name": "Damaged House",
+  "x": -245.4,
+  "z": 344.8,
+  "where": "any"
+ },
+ {
+  "name": "Entrance to Catacombs",
+  "x": -249.0,
+  "z": 243.8,
+  "where": "any"
+ },
+ {
+  "name": "Expo Checkpoint",
+  "x": 213.1,
+  "z": -105.0,
+  "where": "any"
+ },
+ {
+  "name": "Klimov Shopping Mall Exfil",
+  "x": -163.8,
+  "z": -5.7,
+  "where": "any"
+ },
+ {
+  "name": "Klimov Street",
+  "x": -263.4,
+  "z": 43.2,
+  "where": "any"
+ },
+ {
+  "name": "Near Kamchatskaya Arch",
+  "x": 259.6,
+  "z": 48.7,
+  "where": "any"
+ },
+ {
+  "name": "Primorsky Ave Taxi V-Ex",
+  "x": -2.2,
+  "z": 461.2,
+  "where": "any"
+ },
+ {
+  "name": "Scav Checkpoint",
+  "x": 211.3,
+  "z": 82.3,
+  "where": "any"
+ },
+ {
+  "name": "Sewer Manhole",
+  "x": 276.1,
+  "z": 345.4,
+  "where": "any"
+ },
+ {
+  "name": "Sewer River",
+  "x": -267.0,
+  "z": 219.5,
+  "where": "any"
+ },
+ {
+  "name": "Smugglers' Basement",
+  "x": 76.0,
+  "z": 50.0,
+  "where": "any"
+ },
+ {
+  "name": "Stylobate Building Elevator",
+  "x": -44.7,
+  "z": -72.2,
+  "where": "any"
+ },
+ {
+  "name": "Ventilation Shaft",
+  "x": -124.1,
+  "z": 423.9,
+  "where": "any"
+ }
+]

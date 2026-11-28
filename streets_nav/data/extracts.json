@@ -1,0 +1,192 @@
+{
+ "extracts": [
+  {
+   "name": "Basement Entrance",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -249.0,
+   "z": 243.8
+  },
+  {
+   "name": "Cardinal Apartment Complex Parking",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 104.8,
+   "z": -161.2
+  },
+  {
+   "name": "Collapsed Crane",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": 216.1,
+   "z": 272.7
+  },
+  {
+   "name": "Courtyard",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -150.5,
+   "z": 500.1
+  },
+  {
+   "name": "Crash Site",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": 312.7,
+   "z": 406.0
+  },
+  {
+   "name": "Damaged House",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -245.4,
+   "z": 344.8
+  },
+  {
+   "name": "Entrance to Catacombs",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -249.0,
+   "z": 243.8
+  },
+  {
+   "name": "Expo Checkpoint",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": 213.1,
+   "z": -105.0
+  },
+  {
+   "name": "Klimov Shopping Mall Exfil",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -163.8,
+   "z": -5.7
+  },
+  {
+   "name": "Klimov Street (Flare)",
+   "kind": "flare",
+   "factions": [
+    "pmc"
+   ],
+   "x": -263.4,
+   "z": 43.2
+  },
+  {
+   "name": "Near Kamchatskaya Arch",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 259.6,
+   "z": 48.7
+  },
+  {
+   "name": "Pinewood Basement (Co-Op)",
+   "kind": "coop",
+   "factions": [
+    "shared"
+   ],
+   "x": -114.3,
+   "z": 64.9
+  },
+  {
+   "name": "Primorsky Ave Taxi V-Ex",
+   "kind": "car",
+   "factions": [
+    "pmc"
+   ],
+   "x": -2.2,
+   "z": 461.2
+  },
+  {
+   "name": "Scav Checkpoint",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": 211.3,
+   "z": 82.3
+  },
+  {
+   "name": "Sewer Manhole",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 276.1,
+   "z": 345.4
+  },
+  {
+   "name": "Sewer River",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -267.0,
+   "z": 219.5
+  },
+  {
+   "name": "Smugglers' Basement",
+   "kind": "item",
+   "factions": [
+    "pmc"
+   ],
+   "x": 76.0,
+   "z": 50.0
+  },
+  {
+   "name": "Stylobate Building Elevator",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -44.7,
+   "z": -72.2
+  },
+  {
+   "name": "Ventilation Shaft",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -124.1,
+   "z": 423.9
+  }
+ ],
+ "transits": [
+  {
+   "name": "Transit to Ground Zero",
+   "x": -258.0,
+   "z": 104.7
+  },
+  {
+   "name": "Transit to Interchange",
+   "x": 290.6,
+   "z": 502.0
+  },
+  {
+   "name": "Transit to The Lab",
+   "x": 209.5,
+   "z": 82.4
+  }
+ ]
+}

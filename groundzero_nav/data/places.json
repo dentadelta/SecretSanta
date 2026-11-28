@@ -1,0 +1,116 @@
+[
+ {
+  "name": "TerraGroup",
+  "x": -50,
+  "z": 0,
+  "where": "any"
+ },
+ {
+  "name": "Skyside",
+  "x": 150,
+  "z": 1,
+  "where": "any"
+ },
+ {
+  "name": "Fusion",
+  "x": 141,
+  "z": 142,
+  "where": "any"
+ },
+ {
+  "name": "Empire",
+  "x": 14,
+  "z": 201,
+  "where": "any"
+ },
+ {
+  "name": "Capital Insight",
+  "x": 115,
+  "z": 285,
+  "where": "any"
+ },
+ {
+  "name": "Nakatani",
+  "x": 2,
+  "z": 324,
+  "where": "any"
+ },
+ {
+  "name": "Elemental Global",
+  "x": 80,
+  "z": -118,
+  "where": "any"
+ },
+ {
+  "name": "Oasis",
+  "x": 115,
+  "z": 104,
+  "where": "any"
+ },
+ {
+  "name": "ASAP Winery",
+  "x": 115,
+  "z": 30,
+  "where": "any"
+ },
+ {
+  "name": "Tarbank",
+  "x": 43,
+  "z": 150,
+  "where": "any"
+ },
+ {
+  "name": "Gagarin Hotel",
+  "x": 58,
+  "z": 234,
+  "where": "any"
+ },
+ {
+  "name": "M Showroom",
+  "x": 97,
+  "z": 223,
+  "where": "any"
+ },
+ {
+  "name": "Science Office",
+  "x": -13,
+  "z": 48,
+  "where": "any"
+ },
+ {
+  "name": "Emercom Checkpoint",
+  "x": 151.6,
+  "z": -97.5,
+  "where": "any"
+ },
+ {
+  "name": "Mira Ave",
+  "x": 218.2,
+  "z": -38.5,
+  "where": "any"
+ },
+ {
+  "name": "Nakatani Basement Stairs",
+  "x": -16.1,
+  "z": 335.1,
+  "where": "any"
+ },
+ {
+  "name": "Police Cordon V-Ex",
+  "x": -19.5,
+  "z": 114.9,
+  "where": "any"
+ },
+ {
+  "name": "Tartowers Sales Office",
+  "x": 190.8,
+  "z": 133.4,
+  "where": "any"
+ },
+ {
+  "name": "Scav Checkpoint",
+  "x": 25.22,
+  "z": -79.54,
+  "where": "any"
+ }
+]

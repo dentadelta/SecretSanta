@@ -1,0 +1,224 @@
+[
+ {
+  "name": "Resort",
+  "x": -258.2,
+  "z": -71.2,
+  "where": "any"
+ },
+ {
+  "name": "Power Station",
+  "x": -215.8,
+  "z": 178.4,
+  "where": "any"
+ },
+ {
+  "name": "Gas Station",
+  "x": -189.3,
+  "z": 420,
+  "where": "any"
+ },
+ {
+  "name": "Weather Station",
+  "x": -496,
+  "z": 257,
+  "where": "any"
+ },
+ {
+  "name": "Radio Tower",
+  "x": -708.9,
+  "z": 93.91,
+  "where": "any"
+ },
+ {
+  "name": "Swamp",
+  "x": 326,
+  "z": -118.5,
+  "where": "any"
+ },
+ {
+  "name": "Village",
+  "x": 418.4,
+  "z": 118,
+  "where": "any"
+ },
+ {
+  "name": "Cabins",
+  "x": 288,
+  "z": 144,
+  "where": "any"
+ },
+ {
+  "name": "Cottages",
+  "x": 128,
+  "z": 93,
+  "where": "any"
+ },
+ {
+  "name": "Tank Bridge",
+  "x": -355,
+  "z": 188,
+  "where": "any"
+ },
+ {
+  "name": "Pier",
+  "x": -338.6,
+  "z": 525,
+  "where": "any"
+ },
+ {
+  "name": "Scav Island",
+  "x": 216,
+  "z": 424,
+  "where": "any"
+ },
+ {
+  "name": "Bus Stop",
+  "x": -96,
+  "z": -6,
+  "where": "any"
+ },
+ {
+  "name": "Construction",
+  "x": 52,
+  "z": 134,
+  "where": "any"
+ },
+ {
+  "name": "Bunker",
+  "x": -153,
+  "z": -290,
+  "where": "any"
+ },
+ {
+  "name": "Crane",
+  "x": -625,
+  "z": 484,
+  "where": "any"
+ },
+ {
+  "name": "Scav Farm",
+  "x": -622,
+  "z": -202,
+  "where": "any"
+ },
+ {
+  "name": "West Wing",
+  "x": -171,
+  "z": -83,
+  "where": "any"
+ },
+ {
+  "name": "East Wing",
+  "x": -329,
+  "z": -83,
+  "where": "any"
+ },
+ {
+  "name": "Admin",
+  "x": -252,
+  "z": -146,
+  "where": "any"
+ },
+ {
+  "name": "Admin Basement",
+  "x": -256.9,
+  "z": -149.8,
+  "where": "any"
+ },
+ {
+  "name": "CCP Temporary",
+  "x": -855.9,
+  "z": 476.8,
+  "where": "any"
+ },
+ {
+  "name": "Cliff Descent",
+  "x": -196.1,
+  "z": -360.0,
+  "where": "any"
+ },
+ {
+  "name": "Climber's Trail",
+  "x": -214.3,
+  "z": -361.8,
+  "where": "any"
+ },
+ {
+  "name": "East Wing Gym Entrance",
+  "x": -296.9,
+  "z": -100.9,
+  "where": "any"
+ },
+ {
+  "name": "Lighthouse",
+  "x": -458.1,
+  "z": 567.3,
+  "where": "any"
+ },
+ {
+  "name": "Mountain Bunker",
+  "x": -391.0,
+  "z": -385.7,
+  "where": "any"
+ },
+ {
+  "name": "Path to Lighthouse",
+  "x": 448.9,
+  "z": -254.6,
+  "where": "any"
+ },
+ {
+  "name": "Pier Boat",
+  "x": -335.9,
+  "z": 564.1,
+  "where": "any"
+ },
+ {
+  "name": "Railway Bridge",
+  "x": -1025.0,
+  "z": 297.6,
+  "where": "any"
+ },
+ {
+  "name": "Road to Customs",
+  "x": -859.0,
+  "z": 0.5,
+  "where": "any"
+ },
+ {
+  "name": "Road to North V-Ex",
+  "x": -543.1,
+  "z": -378.6,
+  "where": "any"
+ },
+ {
+  "name": "Rock Passage",
+  "x": -200.8,
+  "z": -358.3,
+  "where": "any"
+ },
+ {
+  "name": "Ruined House Fence",
+  "x": 477.8,
+  "z": -66.8,
+  "where": "any"
+ },
+ {
+  "name": "Ruined Road",
+  "x": 366.6,
+  "z": 332.5,
+  "where": "any"
+ },
+ {
+  "name": "Svetliy Dead End",
+  "x": 461.4,
+  "z": 120.6,
+  "where": "any"
+ },
+ {
+  "name": "Tunnel",
+  "x": 376.4,
+  "z": 319.2,
+  "where": "any"
+ }
+]

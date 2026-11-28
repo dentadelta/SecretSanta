@@ -1,0 +1,92 @@
+{
+ "extracts": [
+  {
+   "name": "Emercom Checkpoint",
+   "kind": "normal",
+   "factions": [
+    "shared"
+   ],
+   "x": 151.6,
+   "z": -97.5
+  },
+  {
+   "name": "Mira Ave (Flare)",
+   "kind": "flare",
+   "factions": [
+    "pmc"
+   ],
+   "x": 218.2,
+   "z": -38.5
+  },
+  {
+   "name": "Nakatani Basement Stairs",
+   "kind": "normal",
+   "factions": [
+    "shared"
+   ],
+   "x": -16.1,
+   "z": 335.1
+  },
+  {
+   "name": "Pinewood Basement (Co-Op)",
+   "kind": "coop",
+   "factions": [
+    "shared"
+   ],
+   "x": -113.7,
+   "z": 65.6
+  },
+  {
+   "name": "Police Cordon V-Ex",
+   "kind": "car",
+   "factions": [
+    "pmc"
+   ],
+   "x": -19.5,
+   "z": 114.9
+  },
+  {
+   "name": "Scav Bunker",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 220.4,
+   "z": -705.8
+  },
+  {
+   "name": "Scav Checkpoint (Co-op)",
+   "kind": "coop",
+   "factions": [
+    "shared"
+   ],
+   "x": 25.2,
+   "z": -79.5
+  },
+  {
+   "name": "Tartowers Sales Office",
+   "kind": "item",
+   "factions": [
+    "pmc"
+   ],
+   "x": 190.8,
+   "z": 133.4
+  },
+  {
+   "name": "UN Roadblock",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -527.9,
+   "z": 288.2
+  }
+ ],
+ "transits": [
+  {
+   "name": "Transit to Streets of Tarkov",
+   "x": 229.6,
+   "z": 65.4
+  }
+ ]
+}

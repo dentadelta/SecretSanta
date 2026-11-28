@@ -1,0 +1,23 @@
+# Screenshots from the game (the maps read and delete these)
+/*.png
+/*.jpg
+
+# Not part of this upload
+/weapon_builder/
+
+# Each map's own Edge window profile (cookies, cache) - never upload
+*/data/browser-window/
+
+# Made while playing / personal to this PC
+*/data/exfils.json
+*/data/ocr_crop.png
+*/data/pins.json
+*/data/preview_*.jpg
+price_check/data/
+__pycache__/
+*.pyc
+
+# Big downloads only needed to rebuild the map pictures (build_map.py downloads them again)
+*/data/tarkovdev/*.png
+interchange_nav/data/re3mr/InterchangeRe3mr.png
+woods_nav/output/

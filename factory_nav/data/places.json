@@ -1,0 +1,218 @@
+[
+ {
+  "name": "Office Building",
+  "x": 21,
+  "z": 39,
+  "where": "any"
+ },
+ {
+  "name": "Main Office",
+  "x": 15.5,
+  "z": 39,
+  "where": "any"
+ },
+ {
+  "name": "Breach Room",
+  "x": 24.5,
+  "z": 39,
+  "where": "any"
+ },
+ {
+  "name": "Locked Office",
+  "x": 30.5,
+  "z": 39,
+  "where": "any"
+ },
+ {
+  "name": "North Stairs",
+  "x": 35,
+  "z": 39,
+  "where": "any"
+ },
+ {
+  "name": "South Stairs",
+  "x": 9,
+  "z": 39,
+  "where": "any"
+ },
+ {
+  "name": "Sky Bridge",
+  "x": 34,
+  "z": 26,
+  "where": "any"
+ },
+ {
+  "name": "Connector",
+  "x": 29.5,
+  "z": 17,
+  "where": "any"
+ },
+ {
+  "name": "Locker Rooms",
+  "x": 29,
+  "z": 41,
+  "where": "any"
+ },
+ {
+  "name": "Sinks",
+  "x": 15,
+  "z": 41,
+  "where": "any"
+ },
+ {
+  "name": "Hole",
+  "x": 20,
+  "z": 42,
+  "where": "any"
+ },
+ {
+  "name": "Platform",
+  "x": -3,
+  "z": 37,
+  "where": "any"
+ },
+ {
+  "name": "Servers",
+  "x": -21,
+  "z": 27,
+  "where": "any"
+ },
+ {
+  "name": "Med Tent",
+  "x": -18,
+  "z": -29,
+  "where": "any"
+ },
+ {
+  "name": "Silos",
+  "x": 4.5,
+  "z": 10.5,
+  "where": "any"
+ },
+ {
+  "name": "Heli Crash",
+  "x": 30,
+  "z": -8.5,
+  "where": "any"
+ },
+ {
+  "name": "Pit",
+  "x": -1,
+  "z": 16,
+  "where": "any"
+ },
+ {
+  "name": "Underground Stash",
+  "x": -2,
+  "z": -24.5,
+  "where": "any"
+ },
+ {
+  "name": "Scav Bunker",
+  "x": -20.5,
+  "z": 23,
+  "where": "any"
+ },
+ {
+  "name": "Blue Containers",
+  "x": -18,
+  "z": 50,
+  "where": "any"
+ },
+ {
+  "name": "Wood Room",
+  "x": -45.5,
+  "z": 61,
+  "where": "any"
+ },
+ {
+  "name": "Glass Hall",
+  "x": 68.25,
+  "z": -20,
+  "where": "any"
+ },
+ {
+  "name": "Boilers",
+  "x": 56,
+  "z": 5,
+  "where": "any"
+ },
+ {
+  "name": "Pumping Station",
+  "x": 41,
+  "z": -11,
+  "where": "any"
+ },
+ {
+  "name": "East Halls",
+  "x": 44,
+  "z": -36,
+  "where": "any"
+ },
+ {
+  "name": "Forklifts",
+  "x": 66,
+  "z": -42,
+  "where": "any"
+ },
+ {
+  "name": "Rafters",
+  "x": 18,
+  "z": 4,
+  "where": "any"
+ },
+ {
+  "name": "Camera Bunker Door",
+  "x": -15.7,
+  "z": 40.1,
+  "where": "any"
+ },
+ {
+  "name": "Cellars",
+  "x": 73.9,
+  "z": -29.1,
+  "where": "any"
+ },
+ {
+  "name": "Courtyard Gate",
+  "x": 23.8,
+  "z": 68.9,
+  "where": "any"
+ },
+ {
+  "name": "Gate 0",
+  "x": -63.7,
+  "z": 55.9,
+  "where": "any"
+ },
+ {
+  "name": "Gate 2",
+  "x": 44.9,
+  "z": -53.5,
+  "where": "any"
+ },
+ {
+  "name": "Gate 3",
+  "x": 58.7,
+  "z": 60.9,
+  "where": "any"
+ },
+ {
+  "name": "Med Tent Gate",
+  "x": -17.5,
+  "z": -61.3,
+  "where": "any"
+ },
+ {
+  "name": "Office Window",
+  "x": 17.8,
+  "z": 39.9,
+  "where": "any"
+ },
+ {
+  "name": "Smugglers' Passage",
+  "x": 48.0,
+  "z": -28.9,
+  "where": "any"
+ }
+]

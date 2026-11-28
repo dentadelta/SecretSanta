@@ -1,0 +1,43 @@
+{
+ "title": "Terminal",
+ "normalized_name": "terminal",
+ "port": 8771,
+ "transform": [
+  0.2,
+  0,
+  0.2,
+  0
+ ],
+ "rotation": 180,
+ "bounds": [
+  [
+   463,
+   -580
+  ],
+  [
+   -433,
+   475
+  ]
+ ],
+ "svg_file": "Terminal.svg",
+ "svg_viewbox": [
+  887.70096,
+  1043.9554
+ ],
+ "base": {
+  "type": "svg",
+  "px_per_unit": 4,
+  "svg_layers": [
+   "Ground_Level"
+  ]
+ },
+ "ground": {
+  "id": "ground",
+  "name": "Ground"
+ },
+ "levels": [],
+ "buttons": [
+  "ground"
+ ],
+ "compass": "game"
+}

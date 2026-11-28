@@ -1,0 +1,19 @@
+{
+ "title": "Streets of Tarkov",
+ "normalized_name": "streets-of-tarkov",
+ "port": 8769,
+ "transform": [0.38, 0, 0.38, 0],
+ "bounds": [[323, -295], [-280, 532]],
+ "svg_file": "StreetsOfTarkov.svg",
+ "svg_viewbox": [605.32395, 831.57753],
+ "base": {"type": "svg", "px_per_unit": 6, "svg_layers": ["Ground_Level", "First_Floor"]},
+ "ground": {"id": "ground", "name": "Ground"},
+ "levels": [
+  {"id": "underground", "name": "Underground", "svg": ["Underground_Level"], "y": [-10000, -6]},
+  {"id": "floor2", "name": "2nd floor", "svg": ["Second_Floor"], "y": [10, 15]},
+  {"id": "floor3", "name": "3rd floor", "svg": ["Third_Floor"], "y": [15, 20]},
+  {"id": "floor4", "name": "4th floor", "svg": ["Fourth_Floor"], "y": [20, 25]},
+  {"id": "floor5", "name": "5th floor +", "svg": ["Fifth_Floor"], "y": [25, 10000]}
+ ],
+ "buttons": ["floor5", "floor4", "floor3", "floor2", "ground", "underground"]
+}

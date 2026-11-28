@@ -1,0 +1,230 @@
+{
+ "extracts": [
+  {
+   "name": "Administration Gate",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 664.7,
+   "z": -55.3
+  },
+  {
+   "name": "Boiler Room Basement (Co-op)",
+   "kind": "coop",
+   "factions": [
+    "shared"
+   ],
+   "x": 107.0,
+   "z": -43.6
+  },
+  {
+   "name": "Crossroads",
+   "kind": "normal",
+   "factions": [
+    "pmc",
+    "scav"
+   ],
+   "x": -336.3,
+   "z": -86.4
+  },
+  {
+   "name": "Dorms V-Ex",
+   "kind": "car",
+   "factions": [
+    "pmc"
+   ],
+   "x": 181.1,
+   "z": 213.2
+  },
+  {
+   "name": "Factory Shacks",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 205.6,
+   "z": 3.3
+  },
+  {
+   "name": "Gate Near Medblock",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 62.3,
+   "z": -174.5
+  },
+  {
+   "name": "Old Gas Station",
+   "kind": "normal",
+   "factions": [
+    "scav",
+    "pmc"
+   ],
+   "x": 310.7,
+   "z": -174.9
+  },
+  {
+   "name": "Old Road Gate",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 181.8,
+   "z": 214.0
+  },
+  {
+   "name": "Passage Between Rocks",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 539.4,
+   "z": 200.3
+  },
+  {
+   "name": "RUAF Roadblock",
+   "kind": "normal",
+   "factions": [
+    "pmc",
+    "scav"
+   ],
+   "x": -10.2,
+   "z": -138.4
+  },
+  {
+   "name": "Railroad Passage (Flare)",
+   "kind": "flare",
+   "factions": [
+    "pmc"
+   ],
+   "x": 140.6,
+   "z": -322.8
+  },
+  {
+   "name": "Railroad to Port",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -149.1,
+   "z": 46.7
+  },
+  {
+   "name": "Railroad to Reserve",
+   "kind": "normal",
+   "factions": [
+    "scav",
+    "scav"
+   ],
+   "x": 489.1,
+   "z": 221.4
+  },
+  {
+   "name": "Railroad to Tarkov",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -153.4,
+   "z": -217.7
+  },
+  {
+   "name": "Reserve Checkpoint",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 644.9,
+   "z": 126.9
+  },
+  {
+   "name": "Smugglers' Boat",
+   "kind": "item",
+   "factions": [
+    "pmc"
+   ],
+   "x": -41.5,
+   "z": 122.7
+  },
+  {
+   "name": "Smugglers' Bunker (ZB-1012)",
+   "kind": "item",
+   "factions": [
+    "pmc"
+   ],
+   "x": 462.5,
+   "z": -112.2
+  },
+  {
+   "name": "Sniper Roadblock",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 15.1,
+   "z": 126.3
+  },
+  {
+   "name": "Trailer Park",
+   "kind": "normal",
+   "factions": [
+    "pmc",
+    "scav"
+   ],
+   "x": -316.1,
+   "z": -233.1
+  },
+  {
+   "name": "Warehouse 4",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 341.6,
+   "z": -25.9
+  },
+  {
+   "name": "ZB-1011",
+   "kind": "normal",
+   "factions": [
+    "pmc",
+    "scav"
+   ],
+   "x": 621.5,
+   "z": -126.5
+  },
+  {
+   "name": "ZB-1013",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": 201.0,
+   "z": -153.1
+  }
+ ],
+ "transits": [
+  {
+   "name": "Transit to Reserve",
+   "x": 650.6,
+   "z": 124.9
+  },
+  {
+   "name": "Transit to Factory",
+   "x": 354.3,
+   "z": -190.1
+  },
+  {
+   "name": "Transit to Interchange",
+   "x": -334.2,
+   "z": -211.9
+  },
+  {
+   "name": "Transit to Shoreline",
+   "x": 20.9,
+   "z": 139.6
+  }
+ ]
+}

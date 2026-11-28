@@ -1,0 +1,482 @@
+[
+ {
+  "name": "Power Station",
+  "x": -186.4,
+  "z": -318.7,
+  "where": "outside"
+ },
+ {
+  "name": "Go Kart",
+  "x": 155,
+  "z": -253,
+  "where": "outside"
+ },
+ {
+  "name": "Four Camp",
+  "x": 158,
+  "z": -78.5,
+  "where": "outside"
+ },
+ {
+  "name": "Cargo Containers",
+  "x": 68.2,
+  "z": 312.9,
+  "where": "outside"
+ },
+ {
+  "name": "Wall Break",
+  "x": -260.2,
+  "z": 123.8,
+  "where": "outside"
+ },
+ {
+  "name": "Ramps",
+  "x": -175.5,
+  "z": 145.1,
+  "where": "outside"
+ },
+ {
+  "name": "Oli Tower",
+  "x": 202.3,
+  "z": 219.4,
+  "where": "outside"
+ },
+ {
+  "name": "Idea Tower",
+  "x": 46.5,
+  "z": -358.5,
+  "where": "outside"
+ },
+ {
+  "name": "Scav Camp",
+  "x": 263.2,
+  "z": -11.1,
+  "where": "outside"
+ },
+ {
+  "name": "Highway Construction",
+  "x": 373.5,
+  "z": -391.2,
+  "where": "outside"
+ },
+ {
+  "name": "Garage A",
+  "x": 33,
+  "z": -222,
+  "where": "parking"
+ },
+ {
+  "name": "Garage B",
+  "x": 47,
+  "z": -112,
+  "where": "parking"
+ },
+ {
+  "name": "Garage C",
+  "x": 0,
+  "z": 47,
+  "where": "parking"
+ },
+ {
+  "name": "Garage D",
+  "x": 20,
+  "z": 138,
+  "where": "parking"
+ },
+ {
+  "name": "IDEA",
+  "x": -34,
+  "z": -235,
+  "where": "floor1"
+ },
+ {
+  "name": "Goshan",
+  "x": -115,
+  "z": -45,
+  "where": "floor1"
+ },
+ {
+  "name": "OLI",
+  "x": -28,
+  "z": 140,
+  "where": "floor1"
+ },
+ {
+  "name": "Nortex",
+  "x": 87,
+  "z": -165,
+  "where": "floor1"
+ },
+ {
+  "name": "TRend",
+  "x": 60,
+  "z": -152,
+  "where": "floor1"
+ },
+ {
+  "name": "Mode7",
+  "x": 69.5,
+  "z": -134,
+  "where": "floor1"
+ },
+ {
+  "name": "TTS",
+  "x": 19,
+  "z": -129,
+  "where": "floor1"
+ },
+ {
+  "name": "Book Store",
+  "x": -38,
+  "z": -129,
+  "where": "floor1"
+ },
+ {
+  "name": "Dino Clothes",
+  "x": 91,
+  "z": -119,
+  "where": "floor1"
+ },
+ {
+  "name": "EMERCOM",
+  "x": 18,
+  "z": -103,
+  "where": "floor1"
+ },
+ {
+  "name": "Kostin",
+  "x": -28,
+  "z": -103,
+  "where": "floor1"
+ },
+ {
+  "name": "Bizarro",
+  "x": -65,
+  "z": -103,
+  "where": "floor1"
+ },
+ {
+  "name": "Spiel",
+  "x": 92,
+  "z": -87,
+  "where": "floor1"
+ },
+ {
+  "name": "Voyage",
+  "x": -18,
+  "z": -87,
+  "where": "floor1"
+ },
+ {
+  "name": "Viking",
+  "x": 57,
+  "z": -66,
+  "where": "floor1"
+ },
+ {
+  "name": "Mantis",
+  "x": 13,
+  "z": -66,
+  "where": "floor1"
+ },
+ {
+  "name": "German",
+  "x": -18,
+  "z": -72,
+  "where": "floor1"
+ },
+ {
+  "name": "The National",
+  "x": 57,
+  "z": -32,
+  "where": "floor1"
+ },
+ {
+  "name": "Brutal",
+  "x": 13,
+  "z": -32,
+  "where": "floor1"
+ },
+ {
+  "name": "Kiba",
+  "x": -18,
+  "z": -25,
+  "where": "floor1"
+ },
+ {
+  "name": "Pretty Lights",
+  "x": -34,
+  "z": -20,
+  "where": "floor1"
+ },
+ {
+  "name": "Telespot",
+  "x": 92,
+  "z": -18,
+  "where": "floor1"
+ },
+ {
+  "name": "Revis",
+  "x": 62,
+  "z": -12,
+  "where": "floor1"
+ },
+ {
+  "name": "ADIK",
+  "x": 19,
+  "z": -6,
+  "where": "floor1"
+ },
+ {
+  "name": "Top Brand",
+  "x": 92,
+  "z": 15,
+  "where": "floor1"
+ },
+ {
+  "name": "Sports",
+  "x": 61,
+  "z": 15,
+  "where": "floor1"
+ },
+ {
+  "name": "Yushka",
+  "x": 70,
+  "z": 32,
+  "where": "floor1"
+ },
+ {
+  "name": "Rasmussen",
+  "x": 19.5,
+  "z": 26,
+  "where": "floor1"
+ },
+ {
+  "name": "Avokado",
+  "x": -37,
+  "z": 26,
+  "where": "floor1"
+ },
+ {
+  "name": "Boots 4 Life",
+  "x": 91,
+  "z": 55,
+  "where": "floor1"
+ },
+ {
+  "name": "Texho",
+  "x": 61,
+  "z": 50,
+  "where": "floor1"
+ },
+ {
+  "name": "Dom",
+  "x": 6,
+  "z": 49,
+  "where": "floor1"
+ },
+ {
+  "name": "Father & Sons",
+  "x": 38,
+  "z": -170,
+  "where": "floor2"
+ },
+ {
+  "name": "Tarkovstar",
+  "x": 69,
+  "z": -150,
+  "where": "floor2"
+ },
+ {
+  "name": "Eastland",
+  "x": 26,
+  "z": -149,
+  "where": "floor2"
+ },
+ {
+  "name": "Arena",
+  "x": 71,
+  "z": -130,
+  "where": "floor2"
+ },
+ {
+  "name": "ТАРЗДРАВ",
+  "x": 54,
+  "z": -128,
+  "where": "floor2"
+ },
+ {
+  "name": "МЕБЕЛЬ МК",
+  "x": 20,
+  "z": -128,
+  "where": "floor2"
+ },
+ {
+  "name": "Intourist",
+  "x": 69,
+  "z": -116,
+  "where": "floor2"
+ },
+ {
+  "name": "Burger Spot",
+  "x": -27,
+  "z": -103,
+  "where": "floor2"
+ },
+ {
+  "name": "FCK",
+  "x": 70,
+  "z": -94,
+  "where": "floor2"
+ },
+ {
+  "name": "McDaniels",
+  "x": 70,
+  "z": -87,
+  "where": "floor2"
+ },
+ {
+  "name": "Tarducks",
+  "x": 64,
+  "z": -69,
+  "where": "floor2"
+ },
+ {
+  "name": "Coffee Joy",
+  "x": 43,
+  "z": -69,
+  "where": "floor2"
+ },
+ {
+  "name": "Jacob & Jacob",
+  "x": 15,
+  "z": -74,
+  "where": "floor2"
+ },
+ {
+  "name": "ПУШКИН",
+  "x": -34,
+  "z": -79,
+  "where": "floor2"
+ },
+ {
+  "name": "Sushi Huyushi",
+  "x": 64,
+  "z": -34,
+  "where": "floor2"
+ },
+ {
+  "name": "Underway",
+  "x": -17,
+  "z": -32,
+  "where": "floor2"
+ },
+ {
+  "name": "Burger House",
+  "x": 67,
+  "z": -23.5,
+  "where": "floor2"
+ },
+ {
+  "name": "Philly Cute",
+  "x": -34,
+  "z": -24,
+  "where": "floor2"
+ },
+ {
+  "name": "Shiccos",
+  "x": 67,
+  "z": -16,
+  "where": "floor2"
+ },
+ {
+  "name": "МУЗЕЙ ИСТОРИИ",
+  "x": 17,
+  "z": 0,
+  "where": "floor2"
+ },
+ {
+  "name": "Papillon",
+  "x": 92,
+  "z": 17,
+  "where": "floor2"
+ },
+ {
+  "name": "НА-СВЯЗИ",
+  "x": 70,
+  "z": 27,
+  "where": "floor2"
+ },
+ {
+  "name": "Figaro",
+  "x": 19,
+  "z": 26,
+  "where": "floor2"
+ },
+ {
+  "name": "АПТЕКА",
+  "x": 71,
+  "z": 47,
+  "where": "floor2"
+ },
+ {
+  "name": "SARA",
+  "x": 53,
+  "z": 47,
+  "where": "floor2"
+ },
+ {
+  "name": "Urban Clothes",
+  "x": 26,
+  "z": 46,
+  "where": "floor2"
+ },
+ {
+  "name": "TECHLIGHT",
+  "x": 91,
+  "z": 54,
+  "where": "floor2"
+ },
+ {
+  "name": "Fashion Store",
+  "x": 39,
+  "z": 67,
+  "where": "floor2"
+ },
+ {
+  "name": "Emercom Checkpoint",
+  "x": -321.6,
+  "z": 266.7,
+  "where": "outside"
+ },
+ {
+  "name": "Hole in the Fence",
+  "x": -219.9,
+  "z": -37.0,
+  "where": "outside"
+ },
+ {
+  "name": "Path to River",
+  "x": 613.9,
+  "z": 71.3,
+  "where": "outside"
+ },
+ {
+  "name": "Power Station V-Ex",
+  "x": -302.9,
+  "z": -367.7,
+  "where": "outside"
+ },
+ {
+  "name": "Railway Exfil",
+  "x": 474.6,
+  "z": -433.7,
+  "where": "outside"
+ },
+ {
+  "name": "Saferoom Exfil",
+  "x": -47.7,
+  "z": 44.1,
+  "where": "parking"
+ }
+]

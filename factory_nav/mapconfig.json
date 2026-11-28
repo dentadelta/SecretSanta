@@ -1,0 +1,16 @@
+{
+ "title": "Factory",
+ "normalized_name": "factory",
+ "port": 8770,
+ "transform": [1.629, 119.9, 1.629, 139.3],
+ "rotation": 90,
+ "bounds": [[77, -64.5], [-65.5, 67.4]],
+ "base": {"type": "render", "zoom": 3, "url": "https://assets.tarkov.dev/maps/factory/main/{z}/{x}/{y}.png"},
+ "ground": {"id": "ground", "name": "Ground"},
+ "levels": [
+  {"id": "tunnels", "name": "Tunnels", "url": "https://assets.tarkov.dev/maps/factory/tunnels/{z}/{x}/{y}.png", "y": [-10000, -1]},
+  {"id": "floor2", "name": "2nd floor", "url": "https://assets.tarkov.dev/maps/factory/2nd/{z}/{x}/{y}.png", "y": [3, 6]},
+  {"id": "floor3", "name": "3rd floor", "url": "https://assets.tarkov.dev/maps/factory/3rd/{z}/{x}/{y}.png", "y": [6, 10000]}
+ ],
+ "buttons": ["floor3", "floor2", "ground", "tunnels"]
+}

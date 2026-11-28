@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Train Yard",
+  "x": -30,
+  "z": -882,
+  "where": "any"
+ },
+ {
+  "name": "Drug Lab",
+  "x": -120,
+  "z": -841,
+  "where": "any"
+ },
+ {
+  "name": "Water Treatment",
+  "x": -65,
+  "z": -600,
+  "where": "any"
+ },
+ {
+  "name": "Plant 1",
+  "x": 40,
+  "z": -618,
+  "where": "any"
+ },
+ {
+  "name": "Plant 2",
+  "x": -97,
+  "z": -737,
+  "where": "any"
+ },
+ {
+  "name": "Plant 3",
+  "x": -189,
+  "z": -665,
+  "where": "any"
+ },
+ {
+  "name": "Pipes",
+  "x": -182,
+  "z": -552,
+  "where": "any"
+ },
+ {
+  "name": "Gunner Nest",
+  "x": 18,
+  "z": -453,
+  "where": "any"
+ },
+ {
+  "name": "Island",
+  "x": -177,
+  "z": -356,
+  "where": "any"
+ },
+ {
+  "name": "Cabins",
+  "x": -278,
+  "z": -323,
+  "where": "any"
+ },
+ {
+  "name": "Cottages",
+  "x": -162,
+  "z": -225,
+  "where": "any"
+ },
+ {
+  "name": "Convenience",
+  "x": -55,
+  "z": -288,
+  "where": "any"
+ },
+ {
+  "name": "Red Brick",
+  "x": -75,
+  "z": -284,
+  "where": "any"
+ },
+ {
+  "name": "Hillside",
+  "x": -151,
+  "z": -243,
+  "where": "any"
+ },
+ {
+  "name": "Boathouses",
+  "x": 125,
+  "z": -153,
+  "where": "any"
+ },
+ {
+  "name": "Dead Tree",
+  "x": 62,
+  "z": -60,
+  "where": "any"
+ },
+ {
+  "name": "Construction",
+  "x": 0,
+  "z": -188,
+  "where": "any"
+ },
+ {
+  "name": "Pikes Peak Resort",
+  "x": -107,
+  "z": -53,
+  "where": "any"
+ },
+ {
+  "name": "Grand Chalet",
+  "x": -133,
+  "z": 100,
+  "where": "any"
+ },
+ {
+  "name": "Tennis Court",
+  "x": -70,
+  "z": 129,
+  "where": "any"
+ },
+ {
+  "name": "Lightkeeper Island",
+  "x": 382,
+  "z": 496,
+  "where": "any"
+ },
+ {
+  "name": "Crash Site",
+  "x": -125,
+  "z": 296,
+  "where": "any"
+ },
+ {
+  "name": "Armored Train",
+  "x": 6.3,
+  "z": -869.5,
+  "where": "any"
+ },
+ {
+  "name": "Hideout Under the Landing Stage",
+  "x": 133.1,
+  "z": 286.8,
+  "where": "any"
+ },
+ {
+  "name": "Industrial Zone Gates",
+  "x": -152.6,
+  "z": -794.1,
+  "where": "any"
+ },
+ {
+  "name": "Mountain Pass",
+  "x": -188.5,
+  "z": -64.5,
+  "where": "any"
+ },
+ {
+  "name": "Northern Checkpoint",
+  "x": 114.7,
+  "z": -989.5,
+  "where": "any"
+ },
+ {
+  "name": "Passage by the Lake",
+  "x": -377.3,
+  "z": -643.2,
+  "where": "any"
+ },
+ {
+  "name": "Path to Shoreline",
+  "x": -364.4,
+  "z": -121.4,
+  "where": "any"
+ },
+ {
+  "name": "Scav Hideout at the Grotto",
+  "x": 180.7,
+  "z": -485.9,
+  "where": "any"
+ },
+ {
+  "name": "Southern Road",
+  "x": -295.8,
+  "z": 420.6,
+  "where": "any"
+ }
+]

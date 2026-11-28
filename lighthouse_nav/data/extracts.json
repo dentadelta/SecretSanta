@@ -1,0 +1,126 @@
+{
+ "extracts": [
+  {
+   "name": "Armored Train",
+   "kind": "normal",
+   "factions": [
+    "shared"
+   ],
+   "x": 6.3,
+   "z": -869.5
+  },
+  {
+   "name": "Hideout Under the Landing Stage",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 133.1,
+   "z": 286.8
+  },
+  {
+   "name": "Industrial Zone Gates",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -152.6,
+   "z": -794.1
+  },
+  {
+   "name": "Mountain Pass",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -188.5,
+   "z": -64.5
+  },
+  {
+   "name": "Northern Checkpoint",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": 114.7,
+   "z": -989.5
+  },
+  {
+   "name": "Passage by the Lake",
+   "kind": "item",
+   "factions": [
+    "pmc"
+   ],
+   "x": -377.3,
+   "z": -643.2
+  },
+  {
+   "name": "Path to Shoreline",
+   "kind": "normal",
+   "factions": [
+    "scav",
+    "pmc"
+   ],
+   "x": -364.4,
+   "z": -121.4
+  },
+  {
+   "name": "Scav Hideout at the Grotto",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 180.7,
+   "z": -485.9
+  },
+  {
+   "name": "Side Tunnel (Co-Op)",
+   "kind": "coop",
+   "factions": [
+    "shared"
+   ],
+   "x": -68.3,
+   "z": 318.1
+  },
+  {
+   "name": "Southern Road",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -295.8,
+   "z": 420.6
+  },
+  {
+   "name": "Southern Road Landslide",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -281.3,
+   "z": 420.8
+  }
+ ],
+ "transits": [
+  {
+   "name": "Transit to Shoreline",
+   "x": -338.4,
+   "z": -165.5
+  },
+  {
+   "name": "Transit to Reserve",
+   "x": -293.3,
+   "z": -780.7
+  },
+  {
+   "name": "Transit to Woods",
+   "x": 110.6,
+   "z": -962.8
+  },
+  {
+   "name": "Transit to Icebreaker",
+   "x": 147.4,
+   "z": -182.6
+  }
+ ]
+}

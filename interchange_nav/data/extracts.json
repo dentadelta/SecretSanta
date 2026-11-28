@@ -1,0 +1,81 @@
+{
+ "extracts": [
+  {
+   "name": "Emercom Checkpoint",
+   "kind": "normal",
+   "factions": [
+    "pmc",
+    "scav"
+   ],
+   "x": -321.6,
+   "z": 266.7
+  },
+  {
+   "name": "Hole in the Fence",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -219.9,
+   "z": -37.0
+  },
+  {
+   "name": "Path to River (Flare)",
+   "kind": "flare",
+   "factions": [
+    "pmc"
+   ],
+   "x": 613.9,
+   "z": 71.3
+  },
+  {
+   "name": "Power Station V-Ex",
+   "kind": "car",
+   "factions": [
+    "pmc"
+   ],
+   "x": -302.9,
+   "z": -367.7
+  },
+  {
+   "name": "Railway Exfil",
+   "kind": "normal",
+   "factions": [
+    "scav",
+    "pmc"
+   ],
+   "x": 474.6,
+   "z": -433.7
+  },
+  {
+   "name": "Saferoom Exfil",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -47.7,
+   "z": 44.1
+  },
+  {
+   "name": "Scav Camp (Co-Op)",
+   "kind": "coop",
+   "factions": [
+    "shared"
+   ],
+   "x": -97.5,
+   "z": -73.1
+  }
+ ],
+ "transits": [
+  {
+   "name": "Transit to Customs",
+   "x": 280.3,
+   "z": 435.1
+  },
+  {
+   "name": "Transit to Streets of Tarkov",
+   "x": 271.9,
+   "z": -453.6
+  }
+ ]
+}

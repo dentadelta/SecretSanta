@@ -1,0 +1,8 @@
+Setup on another PC
+-------------------
+1. Code -> Download ZIP.
+2. Extract it so the *_nav folders sit directly inside the game's Screenshots folder in Documents.
+3. Install Python 3 (tick "Add python.exe to PATH"), then run once:  pip install pillow requests
+4. Start the one you need with its .bat file. price_check has its own .bat.
+
+Rebuilding pictures after an update: build_map.py in each folder (also needs: pip install numpy).

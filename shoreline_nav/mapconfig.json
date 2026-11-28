@@ -1,0 +1,18 @@
+{
+ "title": "Shoreline",
+ "normalized_name": "shoreline",
+ "port": 8768,
+ "transform": [0.16, 83.2, 0.16, 111.1],
+ "bounds": [[504, -415], [-1056, 618]],
+ "svg_file": "Shoreline.svg",
+ "svg_viewbox": [1559.5717, 1032.4935],
+ "base": {"type": "render", "zoom": 5, "url": "https://assets.tarkov.dev/maps/shoreline/main_summer/{z}/{x}/{y}.png",
+          "svg_layers": ["First_Floor", "Stairs_Common"]},
+ "ground": {"id": "ground", "name": "Ground"},
+ "levels": [
+  {"id": "basement", "name": "Basement", "svg": ["Underground_Level"], "y": [-1000, -5]},
+  {"id": "floor2", "name": "2nd floor", "svg": ["Second_Floor", "Stairs_Common"], "y": [-1, 2]},
+  {"id": "floor3", "name": "3rd floor", "svg": ["Third_Floor", "Stairs_Common"], "y": [2, 1000]}
+ ],
+ "buttons": ["floor3", "floor2", "ground", "basement"]
+}

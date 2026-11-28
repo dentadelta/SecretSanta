@@ -1,0 +1,103 @@
+{
+ "extracts": [
+  {
+   "name": "Camera Bunker Door",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -15.7,
+   "z": 40.1
+  },
+  {
+   "name": "Cellars",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": 73.9,
+   "z": -29.1
+  },
+  {
+   "name": "Courtyard Gate",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": 23.8,
+   "z": 68.9
+  },
+  {
+   "name": "Gate 0",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -63.7,
+   "z": 55.9
+  },
+  {
+   "name": "Gate 2",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": 44.9,
+   "z": -53.5
+  },
+  {
+   "name": "Gate 3",
+   "kind": "normal",
+   "factions": [
+    "scav",
+    "pmc"
+   ],
+   "x": 58.7,
+   "z": 60.9
+  },
+  {
+   "name": "Med Tent Gate",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -17.5,
+   "z": -61.3
+  },
+  {
+   "name": "Office Window",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 17.8,
+   "z": 39.9
+  },
+  {
+   "name": "Smugglers' Passage",
+   "kind": "item",
+   "factions": [
+    "pmc"
+   ],
+   "x": 48.0,
+   "z": -28.9
+  }
+ ],
+ "transits": [
+  {
+   "name": "Transit to Woods",
+   "x": 24.4,
+   "z": 60.2
+  },
+  {
+   "name": "Transit to Customs",
+   "x": 17.3,
+   "z": -49.6
+  },
+  {
+   "name": "Transit to The Lab",
+   "x": -27.0,
+   "z": -42.8
+  }
+ ]
+}

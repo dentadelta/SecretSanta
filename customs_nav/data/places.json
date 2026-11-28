@@ -1,0 +1,260 @@
+[
+ {
+  "name": "Big Red",
+  "x": -215,
+  "z": -119,
+  "where": "any"
+ },
+ {
+  "name": "Dorms",
+  "x": 200,
+  "z": 150,
+  "where": "any"
+ },
+ {
+  "name": "New Gas",
+  "x": 404,
+  "z": 31,
+  "where": "any"
+ },
+ {
+  "name": "Old Gas",
+  "x": 331,
+  "z": -173,
+  "where": "any"
+ },
+ {
+  "name": "Fortress",
+  "x": 201,
+  "z": -127,
+  "where": "any"
+ },
+ {
+  "name": "Crackhouse",
+  "x": 83,
+  "z": -153,
+  "where": "any"
+ },
+ {
+  "name": "Streamer House",
+  "x": 567,
+  "z": -67,
+  "where": "any"
+ },
+ {
+  "name": "Main Bridge",
+  "x": -69,
+  "z": 9,
+  "where": "any"
+ },
+ {
+  "name": "Sniper Hill",
+  "x": 110,
+  "z": 85,
+  "where": "any"
+ },
+ {
+  "name": "Storage",
+  "x": -288,
+  "z": -134,
+  "where": "any"
+ },
+ {
+  "name": "Trailer Park",
+  "x": -211,
+  "z": -219,
+  "where": "any"
+ },
+ {
+  "name": "Junk Bridge",
+  "x": -66,
+  "z": 46,
+  "where": "any"
+ },
+ {
+  "name": "Repair Shop",
+  "x": 106,
+  "z": -90,
+  "where": "any"
+ },
+ {
+  "name": "Sniper Ridge",
+  "x": 491,
+  "z": 63,
+  "where": "any"
+ },
+ {
+  "name": "Old Construction",
+  "x": 75,
+  "z": -9,
+  "where": "any"
+ },
+ {
+  "name": "Skeleton",
+  "x": 200,
+  "z": -13,
+  "where": "any"
+ },
+ {
+  "name": "Warehouse 3",
+  "x": 390,
+  "z": -94,
+  "where": "any"
+ },
+ {
+  "name": "Depot",
+  "x": 472,
+  "z": -67,
+  "where": "any"
+ },
+ {
+  "name": "Warehouse 7",
+  "x": 555,
+  "z": -118,
+  "where": "any"
+ },
+ {
+  "name": "Military Checkpoint",
+  "x": 572,
+  "z": 0,
+  "where": "any"
+ },
+ {
+  "name": "Bus Station",
+  "x": 238,
+  "z": 53,
+  "where": "any"
+ },
+ {
+  "name": "Warehouse 4",
+  "x": 333,
+  "z": -67,
+  "where": "any"
+ },
+ {
+  "name": "Powerline Tower",
+  "x": 497,
+  "z": 110,
+  "where": "any"
+ },
+ {
+  "name": "Warehouse 17",
+  "x": 46,
+  "z": -59,
+  "where": "any"
+ },
+ {
+  "name": "Administration Gate",
+  "x": 664.7,
+  "z": -55.3,
+  "where": "any"
+ },
+ {
+  "name": "Crossroads",
+  "x": -336.3,
+  "z": -86.4,
+  "where": "any"
+ },
+ {
+  "name": "Dorms V-Ex",
+  "x": 181.1,
+  "z": 213.2,
+  "where": "any"
+ },
+ {
+  "name": "Factory Shacks",
+  "x": 205.6,
+  "z": 3.3,
+  "where": "any"
+ },
+ {
+  "name": "Gate Near Medblock",
+  "x": 62.3,
+  "z": -174.5,
+  "where": "any"
+ },
+ {
+  "name": "Old Gas Station",
+  "x": 310.7,
+  "z": -174.9,
+  "where": "any"
+ },
+ {
+  "name": "Old Road Gate",
+  "x": 181.8,
+  "z": 214.0,
+  "where": "any"
+ },
+ {
+  "name": "Passage Between Rocks",
+  "x": 539.4,
+  "z": 200.3,
+  "where": "any"
+ },
+ {
+  "name": "RUAF Roadblock",
+  "x": -10.2,
+  "z": -138.4,
+  "where": "any"
+ },
+ {
+  "name": "Railroad Passage",
+  "x": 140.6,
+  "z": -322.8,
+  "where": "any"
+ },
+ {
+  "name": "Railroad to Port",
+  "x": -149.1,
+  "z": 46.7,
+  "where": "any"
+ },
+ {
+  "name": "Railroad to Reserve",
+  "x": 489.1,
+  "z": 221.4,
+  "where": "any"
+ },
+ {
+  "name": "Railroad to Tarkov",
+  "x": -153.4,
+  "z": -217.7,
+  "where": "any"
+ },
+ {
+  "name": "Reserve Checkpoint",
+  "x": 644.9,
+  "z": 126.9,
+  "where": "any"
+ },
+ {
+  "name": "Smugglers' Boat",
+  "x": -41.5,
+  "z": 122.7,
+  "where": "any"
+ },
+ {
+  "name": "Smugglers' Bunker (ZB-1012)",
+  "x": 462.5,
+  "z": -112.2,
+  "where": "any"
+ },
+ {
+  "name": "Sniper Roadblock",
+  "x": 15.1,
+  "z": 126.3,
+  "where": "any"
+ },
+ {
+  "name": "ZB-1011",
+  "x": 621.5,
+  "z": -126.5,
+  "where": "any"
+ },
+ {
+  "name": "ZB-1013",
+  "x": 201.0,
+  "z": -153.1,
+  "where": "any"
+ }
+]

@@ -1,0 +1,190 @@
+{
+ "extracts": [
+  {
+   "name": "Boat",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 176.6,
+   "z": 215.9
+  },
+  {
+   "name": "Bridge V-Ex",
+   "kind": "car",
+   "factions": [
+    "pmc"
+   ],
+   "x": -485.3,
+   "z": -504.1
+  },
+  {
+   "name": "Dead Man's Place",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 195.6,
+   "z": 259.2
+  },
+  {
+   "name": "Eastern Rocks",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -509.4,
+   "z": -35.3
+  },
+  {
+   "name": "Friendship Bridge (Co-Op)",
+   "kind": "coop",
+   "factions": [
+    "shared"
+   ],
+   "x": 93.2,
+   "z": -844.0
+  },
+  {
+   "name": "Mountain Stash",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -210.3,
+   "z": -213.5
+  },
+  {
+   "name": "Northern UN Roadblock",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -557.3,
+   "z": -67.0
+  },
+  {
+   "name": "Old Railway Depot",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -517.9,
+   "z": 149.2
+  },
+  {
+   "name": "Outskirts",
+   "kind": "normal",
+   "factions": [
+    "pmc",
+    "scav"
+   ],
+   "x": 349.0,
+   "z": 358.6
+  },
+  {
+   "name": "Power Line Passage (Flare)",
+   "kind": "flare",
+   "factions": [
+    "pmc"
+   ],
+   "x": 574.0,
+   "z": -85.3
+  },
+  {
+   "name": "RUAF Gate",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -142.5,
+   "z": 447.6
+  },
+  {
+   "name": "RUAF Roadblock",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -142.2,
+   "z": 422.4
+  },
+  {
+   "name": "Railway Bridge to Tarkov",
+   "kind": "item",
+   "factions": [
+    "pmc"
+   ],
+   "x": -730.4,
+   "z": 129.3
+  },
+  {
+   "name": "Scav Bunker",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 220.4,
+   "z": -705.8
+  },
+  {
+   "name": "Scav House",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 413.7,
+   "z": 242.2
+  },
+  {
+   "name": "UN Roadblock",
+   "kind": "normal",
+   "factions": [
+    "scav",
+    "pmc"
+   ],
+   "x": -535.2,
+   "z": 287.1
+  },
+  {
+   "name": "ZB-014",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": 447.2,
+   "z": 57.5
+  },
+  {
+   "name": "ZB-016",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -389.2,
+   "z": 11.0
+  }
+ ],
+ "transits": [
+  {
+   "name": "Transit to Factory",
+   "x": -362.1,
+   "z": 361.2
+  },
+  {
+   "name": "Transit to Reserve",
+   "x": 254.3,
+   "z": 362.6
+  },
+  {
+   "name": "Transit to Lighthouse",
+   "x": 496.0,
+   "z": 348.3
+  },
+  {
+   "name": "Transit to Customs",
+   "x": -150.4,
+   "z": 403.4
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "extracts": [
+  {
+   "name": "Armored Train",
+   "kind": "normal",
+   "factions": [
+    "shared"
+   ],
+   "x": 140.8,
+   "z": -146.2
+  },
+  {
+   "name": "Bunker Hermetic Door",
+   "kind": "normal",
+   "factions": [
+    "shared"
+   ],
+   "x": 61.9,
+   "z": -190.5
+  },
+  {
+   "name": "Checkpoint Fence",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 62.0,
+   "z": 134.3
+  },
+  {
+   "name": "Cliff Descent",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -9.2,
+   "z": 208.4
+  },
+  {
+   "name": "D-2",
+   "kind": "normal",
+   "factions": [
+    "pmc"
+   ],
+   "x": -121.5,
+   "z": 172.2
+  },
+  {
+   "name": "Depot Hermetic Door",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": 120.8,
+   "z": -120.3
+  },
+  {
+   "name": "Exit to Woods",
+   "kind": "item",
+   "factions": [
+    "pmc"
+   ],
+   "x": 36.5,
+   "z": -221.6
+  },
+  {
+   "name": "Heating Pipe",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -35.3,
+   "z": -180.1
+  },
+  {
+   "name": "Hole in the Wall by the Mountains",
+   "kind": "normal",
+   "factions": [
+    "scav"
+   ],
+   "x": -261.4,
+   "z": 48.5
+  },
+  {
+   "name": "Scav Lands (Co-Op)",
+   "kind": "coop",
+   "factions": [
+    "shared"
+   ],
+   "x": -127.9,
+   "z": -142.6
+  },
+  {
+   "name": "Sewer Manhole",
+   "kind": "normal",
+   "factions": [
+    "shared"
+   ],
+   "x": 40.2,
+   "z": 76.5
+  }
+ ],
+ "transits": [
+  {
+   "name": "Transit to Customs",
+   "x": -195.8,
+   "z": -115.7
+  },
+  {
+   "name": "Transit to Woods",
+   "x": 216.0,
+   "z": -202.4
+  },
+  {
+   "name": "Transit to Lighthouse",
+   "x": 238.8,
+   "z": -124.3
+  }
+ ]
+}

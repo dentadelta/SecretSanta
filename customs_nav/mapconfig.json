@@ -1,0 +1,512 @@
+{
+ "title": "Customs",
+ "normalized_name": "customs",
+ "port": 8772,
+ "transform": [
+  0.239,
+  168.65,
+  0.239,
+  136.35
+ ],
+ "rotation": 180,
+ "bounds": [
+  [
+   698,
+   -307
+  ],
+  [
+   -372,
+   237
+  ]
+ ],
+ "base": {
+  "type": "render",
+  "zoom": 5,
+  "url": "https://assets.tarkov.dev/maps/customs_0.16/main/{z}/{x}/{y}.png"
+ },
+ "ground": {
+  "id": "ground",
+  "name": "Ground"
+ },
+ "levels": [
+  {
+   "id": "floor2",
+   "name": "2nd floor",
+   "url": "https://assets.tarkov.dev/maps/customs_0.16/2nd/{z}/{x}/{y}.png",
+   "y": [
+    2.7,
+    1000
+   ],
+   "extents": [
+    {
+     "y": [
+      2.7,
+      6.5
+     ],
+     "boxes": [
+      [
+       [
+        243,
+        190
+       ],
+       [
+        165,
+        125
+       ]
+      ],
+      [
+       [
+        116,
+        -83
+       ],
+       [
+        72,
+        -170
+       ]
+      ],
+      [
+       [
+        356,
+        -30
+       ],
+       [
+        341,
+        -84
+       ]
+      ],
+      [
+       [
+        334,
+        -52
+       ],
+       [
+        321,
+        -59
+       ]
+      ],
+      [
+       [
+        589,
+        10
+       ],
+       [
+        577,
+        -1
+       ]
+      ],
+      [
+       [
+        580,
+        -104
+       ],
+       [
+        532,
+        -134
+       ]
+      ],
+      [
+       [
+        625,
+        -120
+       ],
+       [
+        599,
+        -139
+       ]
+      ]
+     ],
+     "what": [
+      "dorms",
+      "mechanic",
+      "switch 2nd",
+      "switch 2nd",
+      "scav checkpoint",
+      "dead scav warehouse",
+      "pump 2nd"
+     ]
+    },
+    {
+     "y": [
+      5.7,
+      1000
+     ],
+     "boxes": [
+      [
+       [
+        580,
+        -104
+       ],
+       [
+        532,
+        -134
+       ]
+      ],
+      [
+       [
+        -199,
+        -90
+       ],
+       [
+        -223,
+        -131
+       ]
+      ],
+      [
+       [
+        239,
+        3
+       ],
+       [
+        169,
+        -160
+       ]
+      ],
+      [
+       [
+        336,
+        -56
+       ],
+       [
+        316,
+        -95
+       ]
+      ],
+      [
+       [
+        584,
+        -46
+       ],
+       [
+        556,
+        -92
+       ]
+      ],
+      [
+       [
+        93,
+        0
+       ],
+       [
+        65,
+        -22
+       ]
+      ]
+     ],
+     "what": [
+      "dead scav warehouse",
+      "big red 2nd",
+      "skeleton",
+      "switch snipe",
+      "USEC 2nd",
+      "construction 2nd"
+     ]
+    },
+    {
+     "y": [
+      14,
+      15
+     ],
+     "boxes": [
+      [
+       [
+        497,
+        -44
+       ],
+       [
+        450,
+        -90
+       ]
+      ]
+     ],
+     "what": [
+      "chemical warehouse sniper scav"
+     ]
+    },
+    {
+     "y": [
+      3.9,
+      7.6
+     ],
+     "boxes": [
+      [
+       [
+        73,
+        57
+       ],
+       [
+        22,
+        -38
+       ]
+      ]
+     ],
+     "what": [
+      "warehouse 17"
+     ]
+    },
+    {
+     "y": [
+      4.4,
+      6.5
+     ],
+     "boxes": [
+      [
+       [
+        119,
+        -57
+       ],
+       [
+        100,
+        -42
+       ]
+      ]
+     ],
+     "what": [
+      "boiler"
+     ]
+    },
+    {
+     "y": [
+      4.6,
+      7.9
+     ],
+     "boxes": [
+      [
+       [
+        279,
+        -79
+       ],
+       [
+        246,
+        -1.4
+       ]
+      ]
+     ],
+     "what": [
+      "oilrig & panda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "floor3",
+   "name": "3rd floor",
+   "url": "https://assets.tarkov.dev/maps/customs_0.16/3rd/{z}/{x}/{y}.png",
+   "y": [
+    5.7,
+    1000
+   ],
+   "extents": [
+    {
+     "y": [
+      5.7,
+      1000
+     ],
+     "boxes": [
+      [
+       [
+        243,
+        190
+       ],
+       [
+        165,
+        125
+       ]
+      ]
+     ],
+     "what": [
+      "dorms"
+     ]
+    },
+    {
+     "y": [
+      7.7,
+      11.3
+     ],
+     "boxes": [
+      [
+       [
+        73,
+        -73
+       ],
+       [
+        22,
+        -38
+       ]
+      ]
+     ],
+     "what": [
+      "warehouse 17"
+     ]
+    },
+    {
+     "y": [
+      6.7,
+      11.6
+     ],
+     "boxes": [
+      [
+       [
+        126,
+        -64
+       ],
+       [
+        88,
+        -35
+       ]
+      ]
+     ],
+     "what": [
+      "boiler"
+     ]
+    },
+    {
+     "y": [
+      8.0,
+      11.1
+     ],
+     "boxes": [
+      [
+       [
+        279,
+        -79
+       ],
+       [
+        246,
+        -1.4
+       ]
+      ]
+     ],
+     "what": [
+      "oilrig & panda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "floor4",
+   "name": "4th floor",
+   "url": "https://assets.tarkov.dev/maps/customs_0.16/4th/{z}/{x}/{y}.png",
+   "y": [
+    11.2,
+    54.7
+   ],
+   "extents": [
+    {
+     "y": [
+      11.2,
+      54.7
+     ],
+     "boxes": [
+      [
+       [
+        279,
+        -79
+       ],
+       [
+        246,
+        -1.4
+       ]
+      ]
+     ],
+     "what": [
+      "oilrig & panda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "underground",
+   "name": "Underground",
+   "url": "https://assets.tarkov.dev/maps/customs_0.16/underground/{z}/{x}/{y}.png",
+   "y": [
+    -1000,
+    0.5
+   ],
+   "extents": [
+    {
+     "y": [
+      -1000,
+      0.5
+     ],
+     "boxes": [
+      [
+       [
+        635,
+        -137
+       ],
+       [
+        620,
+        -125
+       ]
+      ],
+      [
+       [
+        473,
+        -122
+       ],
+       [
+        458,
+        -110
+       ]
+      ],
+      [
+       [
+        314,
+        -173
+       ],
+       [
+        308,
+        -184
+       ]
+      ],
+      [
+       [
+        349,
+        -88
+       ],
+       [
+        323,
+        -32
+       ]
+      ],
+      [
+       [
+        219,
+        -158
+       ],
+       [
+        193,
+        -137
+       ]
+      ],
+      [
+       [
+        122,
+        -61
+       ],
+       [
+        88,
+        -40
+       ]
+      ]
+     ],
+     "what": [
+      "zb-1011",
+      "zb-1012",
+      "old gas",
+      "switch basement",
+      "zb-013",
+      "boiler room"
+     ]
+    }
+   ]
+  }
+ ],
+ "buttons": [
+  "floor4",
+  "floor3",
+  "floor2",
+  "ground",
+  "underground"
+ ]
+}
