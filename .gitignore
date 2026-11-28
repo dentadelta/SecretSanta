@@ -13,7 +13,6 @@
 */data/ocr_crop.png
 */data/pins.json
 */data/preview_*.jpg
-price_check/data/
 __pycache__/
 *.pyc
 
