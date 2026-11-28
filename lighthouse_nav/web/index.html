@@ -75,6 +75,10 @@
   #pinBtn { background: #1b201d; color: var(--text); border: 1px solid #3fc1ff; border-radius: 8px; padding: 9px 14px;
     font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; width: 100%; }
   #pinBtn:hover { background: #252b27; }
+  #routeCard { padding: 10px 12px; min-width: 250px; }
+  #routeBtn { background: #1b201d; color: var(--text); border: 1px solid #ff4b2e; border-radius: 8px; padding: 9px 14px;
+    font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; width: 100%; }
+  #routeBtn:hover { background: #252b27; }
   #pinBtn.placing { background: #3fc1ff; color: #111; }
   #pinHint { color: var(--muted); font-size: 13px; margin-top: 6px; }
   #pinHint:empty { display: none; }
@@ -154,6 +158,9 @@
   <button id="pinBtn" title="Then click the spot on the map">📍 Add pin</button>
   <div id="pinHint"></div>
   <div id="pinList"></div>
+</div>
+<div id="routeCard" class="card">
+  <button id="routeBtn" title="Clear the dotted route, e.g. when a new raid starts">↺ Reset route</button>
 </div>
 </div>
 <div id="photo" class="card hidden"><img id="photoImg" alt="Latest screenshot"></div>
@@ -279,6 +286,12 @@
   const pinLayer = L.layerGroup().addTo(map), miniPins = L.layerGroup().addTo(mini);
   const pinBtn = document.getElementById('pinBtn'), pinHint = document.getElementById('pinHint'), pinList = document.getElementById('pinList');
   let pins = [], placing = false;
+  // Reset route: clears the dotted trail of where you've been (press it when a new raid starts).
+  document.getElementById('routeBtn').onclick = () => {
+    trail = [];
+    try { sessionStorage.setItem('trail_' + meta.title + '', '[]'); } catch (e) {}
+    drawTrail();
+  };
   const WORDS = ['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'];
   async function pinCall(path, body) {
     try {
