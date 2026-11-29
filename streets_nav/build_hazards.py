@@ -28,6 +28,10 @@ def main():
     m = next(x for x in maps if x.get("normalizedName") == name)
     out = []
     for h in m.get("hazards") or []:
+        # Sniper zones left out on Streets: the game data shades most of Klimov St, which you can walk safely.
+        # The real kill zones at the blocked street ends are already drawn (red) in the map picture itself.
+        if name == "streets-of-tarkov" and h["hazardType"] == "sniper":
+            continue
         if len(h.get("outline") or []) >= 3:
             out.append({"type": h["hazardType"], "outline": [[round(p["x"], 1), round(p["z"], 1)] for p in h["outline"]]})
     for zn in ((m.get("artillery") or {}).get("zones") or []):
