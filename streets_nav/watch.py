@@ -122,6 +122,8 @@ class LevelMap:
         self.floors = fl["floors"]
         self.levels = [lv for lv in CFG["levels"] if lv["id"] in self.floors]
         self.places = json.loads((DATA / "places.json").read_text(encoding="utf8"))
+        gp = DATA / "ground.json"   # street heights (only maps that need them: build_ground.py)
+        self.ground = json.loads(gp.read_text(encoding="utf8")) if gp.exists() else []
 
     def to_px(self, x, z):
         a = self.A
@@ -134,16 +136,31 @@ class LevelMap:
         rows = f["mask"]
         return 0 <= r < len(rows) and 0 <= c < len(rows[0]) and rows[r][c] == "1"
 
+    def ground_at(self, x, z):
+        """Street height near (x, z), from where you spawn and extract (build_ground.py). None if not known."""
+        if not self.ground:
+            return None
+        near = sorted(self.ground, key=lambda p: (p[0] - x) ** 2 + (p[2] - z) ** 2)[:4]
+        return sorted(p[1] for p in near)[len(near) // 2 - 1 if len(near) > 1 else 0]
+
+    def _band(self, lv, x, y, z):
+        """(height range, your height) for a level. Most use the game height; levels with "above_ground"
+        use how far above the street nearby you are (Streets is hilly: the street is anywhere from -2 to +4 m)."""
+        if "above_ground" in lv:
+            g = self.ground_at(x, z)
+            return lv["above_ground"], y - (g if g is not None else 0)
+        return lv["y"], y
+
     def floor_at(self, x, y, z):
         u, v = self.to_px(x, z)
-        here = [lv for lv in self.levels if self._inside(lv["id"], u, v)]
-        for lv in here:                              # a level covering this height and this spot
-            if lv["y"][0] <= y < lv["y"][1]:
+        here = [(lv, *self._band(lv, x, y, z)) for lv in self.levels if self._inside(lv["id"], u, v)]
+        for lv, rng, h in here:                      # a level covering this height and this spot
+            if rng[0] <= h < rng[1]:
                 return lv["id"]
         # Higher than the levels drawn here (e.g. that wing has no 3rd floor): the highest upper floor below you.
-        upper = [lv for lv in here if -999 < lv["y"][0] <= y]
+        upper = [(rng[0], lv) for lv, rng, h in here if -999 < rng[0] <= h]
         if upper:
-            return max(upper, key=lambda lv: lv["y"][0])["id"]
+            return max(upper, key=lambda t: t[0])[1]["id"]
         return CFG["ground"]["id"]
 
     def nearest(self, x, z, floor, n=3):

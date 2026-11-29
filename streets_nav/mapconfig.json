@@ -10,10 +10,10 @@
  "ground": {"id": "ground", "name": "Ground"},
  "levels": [
   {"id": "underground", "name": "Underground", "svg": ["Underground_Level"], "y": [-10000, -6]},
-  {"id": "floor2", "name": "2nd floor", "svg": ["Second_Floor"], "y": [10, 15]},
-  {"id": "floor3", "name": "3rd floor", "svg": ["Third_Floor"], "y": [15, 20]},
-  {"id": "floor4", "name": "4th floor", "svg": ["Fourth_Floor"], "y": [20, 25]},
-  {"id": "floor5", "name": "5th floor +", "svg": ["Fifth_Floor"], "y": [25, 10000]}
+  {"id": "floor2", "name": "2nd floor", "svg": ["Second_Floor"], "above_ground": [2.5, 6.5]},
+  {"id": "floor3", "name": "3rd floor", "svg": ["Third_Floor"], "above_ground": [6.5, 10]},
+  {"id": "floor4", "name": "4th floor", "svg": ["Fourth_Floor"], "above_ground": [10, 13.5]},
+  {"id": "floor5", "name": "5th floor +", "svg": ["Fifth_Floor"], "above_ground": [13.5, 10000]}
  ],
  "buttons": ["floor5", "floor4", "floor3", "floor2", "ground", "underground"]
 }
