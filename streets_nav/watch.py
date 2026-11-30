@@ -185,7 +185,14 @@ def describe(im, name):
         "fx": round(shot["fx"], 4), "fz": round(shot["fz"], 4), "pitch": round(shot["pitch"], 1),
         "bearing": round(bearing), "facing": word, "floor": floor, "floorName": FLOOR_NAMES[floor],
         "near": [{"m": round(d), "dir": w, "place": p} for d, p, w in im.nearest(shot["x"], shot["z"], floor)],
+        "above": above_street(im, shot["x"], shot["y"], shot["z"]),
     }
+
+
+def above_street(im, x, y, z):
+    """How high above the street nearby you are (m): the 3D view lifts your dot by this much."""
+    g = im.ground_at(x, z) if hasattr(im, "ground_at") else None
+    return 0.0 if g is None else round(max(0.0, y - g), 1)
 
 
 def publish(entry=None, exfils=None):
@@ -346,7 +353,8 @@ def lower_priority(pid=None):
 
 # ---------- web server ----------
 
-TILE_SETS = tuple([CFG["ground"]["id"]] + [lv["id"] for lv in CFG["levels"]])
+TILE_SETS = tuple([CFG["ground"]["id"]] + [lv["id"] for lv in CFG["levels"]] + ["3d"])
+WARP3D = HERE / "data" / "s3d" / "warp.json"   # the 3D picture's fit (build_3d.py); no file = flat map only
 
 
 # ---------- your own pins (saved in data/pins.json) ----------
@@ -591,7 +599,9 @@ def main():
     state["pins"] = load_pins()
     hz = HERE / "data" / "hazards.json"   # danger areas (build_hazards.py)
     srv.meta["hazards"] = json.loads(hz.read_text(encoding="utf8")) if hz.exists() else []
-    saved = json.loads(EXFIL_FILE.read_text(encoding="utf8")) if EXFIL_FILE.exists() else {"time": None, "list": []}
+    if WARP3D.exists() and (DATA / "tiles" / "3d").is_dir():
+        srv.meta["view3d"] = json.loads(WARP3D.read_text(encoding="utf8"))
+    saved =json.loads(EXFIL_FILE.read_text(encoding="utf8")) if EXFIL_FILE.exists() else {"time": None, "list": []}
     publish(exfils=saved)
 
     print(f"Watching {SHOTS}")

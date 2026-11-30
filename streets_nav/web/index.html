@@ -186,18 +186,50 @@
   const crs = L.extend({}, L.CRS.Simple, { transformation: new L.Transformation(1, 0, 1, 0) });
   // Game (x, z) -> pixel on tarkov.dev's render (exact; same maths as watch.py).
   const A = meta.A;
-  const pos = (x, z) => L.latLng(A[1][0] * x + A[1][1] * z + A[1][2], A[0][0] * x + A[0][1] * z + A[0][2]);
-  const imgBounds = L.latLngBounds([0, 0], [meta.height, meta.width]);
-  const mapArea = L.latLngBounds([0, 0], [meta.height, meta.width]);
+  const flatPos = (x, z) => L.latLng(A[1][0] * x + A[1][1] * z + A[1][2], A[0][0] * x + A[0][1] * z + A[0][2]);
+  // 3D view: re3mr's slanted 3D picture, lined up by build_3d.py (projection + a smooth bend). The 'View' button
+  // under the levels switches between it and the flat plan (remembered); the flat plan shows each floor's rooms.
+  const W3 = meta.view3d;
+  let use3d = !!W3;
+  try { use3d = !!W3 && localStorage.getItem('view_' + meta.title) !== 'flat'; } catch (e) {}
+  function warp(x, z) {   // game (x, z) at street level -> 3D picture pixel [u, v]
+    const H = W3.H, w = H[2][0] * x + H[2][1] * z + H[2][2], k2 = 2 * W3.L * W3.L;
+    let u = (H[0][0] * x + H[0][1] * z + H[0][2]) / w, v = (H[1][0] * x + H[1][1] * z + H[1][2]) / w;
+    for (let i = 0; i < W3.centers.length; i++) {
+      const c = W3.centers[i], k = Math.exp(-((x - c[0]) ** 2 + (z - c[1]) ** 2) / k2);
+      u += k * W3.alpha[i][0]; v += k * W3.alpha[i][1];
+    }
+    return [u, v];
+  }
+  function unwarp(u, v) {   // 3D picture pixel -> game (x, z): undo the projection, then a few Newton steps for the bend
+    const [[a, b, c], [d, e, f], [g, h, i]] = W3.H;
+    const den = (d * h - e * g) * u + (b * g - a * h) * v + (a * e - b * d);
+    let x = ((e * i - f * h) * u + (c * h - b * i) * v + (b * f - c * e)) / den;
+    let z = ((f * g - d * i) * u + (a * i - c * g) * v + (c * d - a * f)) / den;
+    for (let k = 0; k < 8; k++) {
+      const p = warp(x, z), px = warp(x + 0.5, z), pz = warp(x, z + 0.5);
+      const j11 = (px[0] - p[0]) / 0.5, j21 = (px[1] - p[1]) / 0.5, j12 = (pz[0] - p[0]) / 0.5, j22 = (pz[1] - p[1]) / 0.5;
+      const ru = u - p[0], rv = v - p[1], det = j11 * j22 - j12 * j21;
+      x += (j22 * ru - j12 * rv) / det; z += (-j21 * ru + j11 * rv) / det;
+    }
+    return [x, z];
+  }
+  // pos(x, z, up): up = metres above the street (only your own dot uses it: upstairs shows on the building, not under it)
+  const pos = use3d ? (x, z, up) => { const p = warp(x, z); return L.latLng(p[1] - (up || 0) * W3.up_px_per_m, p[0]); } : flatPos;
+  const imgBounds = use3d ? L.latLngBounds([0, 0], [W3.height, W3.width]) : L.latLngBounds([0, 0], [meta.height, meta.width]);
+  const mapArea = use3d ? L.latLngBounds([W3.area[1], W3.area[0]], [W3.area[3], W3.area[2]]) : imgBounds;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
   function makeMap(el, opts) {
     // No animations: the map only moves when you take a screenshot, so jump instead of gliding.
     const m = L.map(el, Object.assign({ crs, zoomSnap: 0.25, fadeAnimation: false, zoomAnimation: false,
       markerZoomAnimation: false, inertia: false }, opts));
-    L.tileLayer('tiles/ground/{z}/{x}/{y}.jpg', { tileSize: 256, minNativeZoom: meta.minZoom, maxNativeZoom: 0, minZoom: -8, maxZoom: 3,
+    L.tileLayer(use3d ? 'tiles/3d/{z}/{x}/{y}.jpg' : 'tiles/ground/{z}/{x}/{y}.jpg', { tileSize: 256,
+      minNativeZoom: use3d ? W3.min_zoom : meta.minZoom, maxNativeZoom: 0, minZoom: -8, maxZoom: 3,
       bounds: imgBounds, noWrap: true, keepBuffer: 1, updateWhenIdle: true,
-      attribution: opts.attributionControl === false ? '' : 'Map render by <a href="https://tarkov.dev" target="_blank">tarkov.dev</a>' }).addTo(m);
+      attribution: opts.attributionControl === false ? '' : use3d
+        ? '3D map by <a href="https://re3mr.com" target="_blank">re3mr</a> (CC BY-NC-SA 4.0), via <a href="https://tarkov.dev" target="_blank">tarkov.dev</a>'
+        : 'Map render by <a href="https://tarkov.dev" target="_blank">tarkov.dev</a>' }).addTo(m);
     return m;
   }
   const map = makeMap('map', { minZoom: -3, maxZoom: 2, zoomControl: false, maxBounds: imgBounds.pad(0.1) });
@@ -210,7 +242,7 @@
 
   // Levels: the chosen floor's plan is laid over the mall (only those tiles; the rest is the normal map).
   const floorLayers = {};
-  for (const [f, b] of Object.entries(meta.boxes)) {
+  for (const [f, b] of Object.entries(use3d ? {} : meta.boxes)) {   // the 3D picture has no floor plans
     floorLayers[f] = L.tileLayer(`tiles/${f}/{z}/{x}/{y}.jpg`, { tileSize: 256, minNativeZoom: meta.minZoom, maxNativeZoom: 0,
       minZoom: -8, maxZoom: 3, bounds: L.latLngBounds([b[1], b[0]], [b[3], b[2]]), noWrap: true, keepBuffer: 1,
       updateWhenIdle: true, zIndex: 2, attribution: '' });
@@ -233,6 +265,21 @@
     if (lb && !map.getBounds().intersects(lb)) map.panTo(lb.getCenter(), { animate: false });
   });
   flBtns.forEach(b => b.classList.toggle('on', b.dataset.f === viewFloor));
+  if (use3d) {   // no floor plans in 3D: the level you're on is in the box at the top instead
+    flBtns.forEach(b => b.classList.add('hidden'));
+    document.querySelector('#floors .lbl').textContent = 'View';
+  }
+  if (W3) {
+    const viewBtn = document.createElement('button');
+    viewBtn.className = 'fl tog';
+    viewBtn.textContent = use3d ? 'View: 3D' : 'View: Flat';
+    viewBtn.title = use3d ? 'Switch to the flat plan (it shows the rooms on each floor)' : 'Switch to the 3D picture';
+    document.getElementById('floors').appendChild(viewBtn);
+    viewBtn.onclick = () => {
+      try { localStorage.setItem('view_' + meta.title, use3d ? 'flat' : '3d'); } catch (e) {}
+      location.reload();
+    };
+  }
 
   // Danger areas from the game data, hatched: mines, border-sniper zones, mortar strike zones.
   const hzLayer = L.layerGroup().addTo(map);
@@ -302,15 +349,16 @@
   }
   function pinWhere(p) {
     if (!shot) return '';
-    let you; try { you = pos(shot.x, shot.z); } catch (e) { return ''; }
+    let you; try { you = flatPos(shot.x, shot.z); } catch (e) { return ''; }   // pins keep flat-plan pixels (u, v)
     const m = Math.round(Math.hypot(p.x - shot.x, p.z - shot.z));
     const deg = ((Math.atan2(p.u - you.lng, -(p.v - you.lat)) * 180 / Math.PI) - (meta.northAngle || 0) + 720) % 360;
     return m < 5 ? 'here' : `${m} m ${WORDS[Math.round(deg / 22.5) % 16]}`;
   }
+  const pinLL = p => use3d ? pos(p.x, p.z) : L.latLng(p.v, p.u);
   function drawPins() {
     pinLayer.clearLayers(); miniPins.clearLayers();
     for (const p of pins) {
-      const ll = L.latLng(p.v, p.u);
+      const ll = pinLL(p);
       L.marker(ll, { zIndexOffset: 900, icon: L.divIcon({ className: '', iconSize: [0, 0],
         html: `<div class="pinMark" title="${esc(p.name)}">📍</div><span class="pinName">${esc(p.name + floorLabel(p))}</span>` }) })
         .on('click', () => renamePin(p)).addTo(pinLayer);
@@ -329,7 +377,7 @@
     if (e.target.classList.contains('del')) {
       if (confirm(`Delete the pin "${p.name}"?`)) pinCall('pins/delete', { id: p.id });
     } else if (e.target.classList.contains('nm')) {
-      map.setView(L.latLng(p.v, p.u), Math.max(map.getZoom(), -1), { animate: false });
+      map.setView(pinLL(p), Math.max(map.getZoom(), -1), { animate: false });
     }
   });
   pinList.addEventListener('dblclick', e => {
@@ -355,7 +403,9 @@
     stopPlacing();
     const name = prompt('Name this pin (e.g. the quest or place):', `Pin ${pins.length + 1}`);
     if (name === null) return;
-    pinCall('pins/add', { u: e.latlng.lng, v: e.latlng.lat, name: name.trim(), floor: curFloor() });
+    let ll = e.latlng;
+    if (use3d) { const g = unwarp(ll.lng, ll.lat); ll = flatPos(g[0], g[1]); }   // pins are saved in flat-plan pixels
+    pinCall('pins/add', { u: ll.lng, v: ll.lat, name: name.trim(), floor: curFloor() });
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && placing) stopPlacing(); });
   const youLayer = L.layerGroup().addTo(map), trailLayer = L.layerGroup().addTo(map);
@@ -364,18 +414,19 @@
   try { trail = JSON.parse(sessionStorage.getItem('trail_' + meta.title + '') || '[]'); } catch (e) {}
 
   function facingCone(s, len) {
-    const n = Math.hypot(s.fx, s.fz) || 1, fx = s.fx / n, fz = s.fz / n, pts = [pos(s.x, s.z)];
+    const up = s.above || 0;   // 3D view: drawn at your height
+    const n = Math.hypot(s.fx, s.fz) || 1, fx = s.fx / n, fz = s.fz / n, pts = [pos(s.x, s.z, up)];
     for (let a = -35; a <= 35; a += 7) {
       const r = a * Math.PI / 180, c = Math.cos(r), si = Math.sin(r);
-      pts.push(pos(s.x + (fx * c - fz * si) * len, s.z + (fx * si + fz * c) * len));
+      pts.push(pos(s.x + (fx * c - fz * si) * len, s.z + (fx * si + fz * c) * len, up));
     }
-    return { pts, tip: pos(s.x + fx * len * 0.75, s.z + fz * len * 0.75) };
+    return { pts, tip: pos(s.x + fx * len * 0.75, s.z + fz * len * 0.75, up) };
   }
 
   function drawYou() {
     youLayer.clearLayers(); miniYou.clearLayers();
     if (!shot) return;
-    const p = pos(shot.x, shot.z), cone = facingCone(shot, 45);
+    const p = pos(shot.x, shot.z, shot.above), cone = facingCone(shot, 45);
     const same = viewFloor === shot.floor, o = same ? 1 : 0.4;   // faded when you're looking at another level
     L.polygon(cone.pts, { color: '#ffd23f', weight: 1, opacity: o, fillColor: '#ffd23f', fillOpacity: 0.18 * o, interactive: false }).addTo(youLayer);
     L.polyline([p, cone.tip], { color: '#ffd23f', weight: 5, opacity: o, interactive: false }).addTo(youLayer);
@@ -432,7 +483,7 @@
       info.classList.remove('flash'); void info.offsetWidth; info.classList.add('flash');
     }
     drawTrail(); drawYou(); drawExfils(); renderPinList();
-    map.setView(pos(s.x, s.z), first ? -0.5 : Math.max(map.getZoom(), -2), { animate: false });
+    map.setView(pos(s.x, s.z, s.above), first ? -0.5 : Math.max(map.getZoom(), -2), { animate: false });
     tickAge();
   }
 

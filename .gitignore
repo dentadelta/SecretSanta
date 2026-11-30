@@ -21,3 +21,4 @@ __pycache__/
 interchange_nav/data/re3mr/InterchangeRe3mr.png
 woods_nav/output/
 */data/last.json
+streets_nav/data/s3d/streets-3d.jpg
