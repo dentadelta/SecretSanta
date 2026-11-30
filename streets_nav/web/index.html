@@ -190,8 +190,13 @@
   // 3D view: re3mr's slanted 3D picture, lined up by build_3d.py (projection + a smooth bend). The 'View' button
   // under the levels switches between it and the flat plan (remembered); the flat plan shows each floor's rooms.
   const W3 = meta.view3d;
-  let use3d = !!W3;
-  try { use3d = !!W3 && localStorage.getItem('view_' + meta.title) !== 'flat'; } catch (e) {}
+  let want3d = !!W3;   // the View button: 3D (switches to the flat plan by itself while you're upstairs) or always flat
+  try { want3d = !!W3 && localStorage.getItem('view_' + meta.title) !== 'flat'; } catch (e) {}
+  // The 3D picture has no floors: on any level other than the street, show the flat plan with that floor's rooms.
+  const needsPlan = s => !!s && s.floor !== meta.ground;
+  let startShot = null;
+  if (want3d) { try { startShot = (await (await fetch('state?v=-1', { cache: 'no-store' })).json()).shot; } catch (e) {} }
+  const use3d = want3d && !needsPlan(startShot);
   function warp(x, z) {   // game (x, z) at street level -> 3D picture pixel [u, v]
     const H = W3.H, w = H[2][0] * x + H[2][1] * z + H[2][2], k2 = 2 * W3.L * W3.L;
     let u = (H[0][0] * x + H[0][1] * z + H[0][2]) / w, v = (H[1][0] * x + H[1][1] * z + H[1][2]) / w;
@@ -272,11 +277,12 @@
   if (W3) {
     const viewBtn = document.createElement('button');
     viewBtn.className = 'fl tog';
-    viewBtn.textContent = use3d ? 'View: 3D' : 'View: Flat';
-    viewBtn.title = use3d ? 'Switch to the flat plan (it shows the rooms on each floor)' : 'Switch to the 3D picture';
+    viewBtn.textContent = !want3d ? 'View: Flat' : use3d ? 'View: 3D' : 'View: 3D (flat upstairs)';
+    viewBtn.title = want3d ? 'Now: 3D on the street, the flat plan by itself when you are upstairs or underground. Click: always flat'
+                           : 'Switch to the 3D picture (it changes to the flat plan by itself when you are upstairs)';
     document.getElementById('floors').appendChild(viewBtn);
     viewBtn.onclick = () => {
-      try { localStorage.setItem('view_' + meta.title, use3d ? 'flat' : '3d'); } catch (e) {}
+      try { localStorage.setItem('view_' + meta.title, want3d ? 'flat' : '3d'); } catch (e) {}
       location.reload();
     };
   }
@@ -461,6 +467,16 @@
   }
 
   function show(s, isNew) {
+    // Went upstairs / back down to the street since the page was drawn: redraw in the right view.
+    if (want3d && needsPlan(s) === use3d) {
+      if (isNew) {   // keep this screenshot in the route before reloading
+        const last = trail[trail.length - 1];
+        if (!last || last[0] !== s.x || last[1] !== s.z) trail.push([s.x, s.z]);
+        try { sessionStorage.setItem('trail_' + meta.title + '', JSON.stringify(trail.slice(-30))); } catch (e) {}
+      }
+      location.reload();
+      return;
+    }
     const first = !shot;
     shot = s;
     document.getElementById('wait').classList.add('hidden');
